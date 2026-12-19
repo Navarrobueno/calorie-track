@@ -43,7 +43,7 @@ Cada conta pode registrar **uma pesagem por data**. Salvar novamente atualiza a 
 
 ## Como executar
 
-Instale [Node.js 24](https://nodejs.org/) com npm. Para usar o banco principal, tenha também um servidor MySQL 8 ou superior. Os comandos abaixo usam PowerShell na raiz do projeto.
+Instale [Node.js 24](https://nodejs.org/) com npm e um servidor MySQL 8 ou superior. Os comandos abaixo usam PowerShell na raiz do projeto.
 
 ### 1. Instale as dependências e prepare o ambiente
 
@@ -55,11 +55,9 @@ node -e "console.log(require('node:crypto').randomBytes(48).toString('hex'))"
 
 Cole o valor gerado em `JWT_SECRET` no arquivo `.env`. Em uma instalação existente, mantenha a chave atual para preservar as sessões.
 
-### 2. Escolha o banco
+### 2. Configure o MySQL
 
-**Para experimentar com SQLite**, defina `DB_DRIVER=sqlite` no `.env` e siga para a etapa 3. O Node cria `calorie.sqlite` localmente e pode emitir um aviso experimental. Cada banco tem seus próprios dados. Trocar o driver não transfere registros.
-
-**Para usar MySQL**, execute o SQL abaixo como administrador em uma instalação nova. Substitua a senha de exemplo.
+Em uma instalação nova, execute o SQL abaixo como administrador. Substitua a senha de exemplo.
 
 ```sql
 CREATE DATABASE calorie_track CHARACTER SET utf8mb4;
@@ -71,7 +69,6 @@ ON calorie_track.* TO 'calorie'@'127.0.0.1';
 Configure o mesmo usuário e senha no `.env`.
 
 ```dotenv
-DB_DRIVER=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_NAME=calorie_track
@@ -84,11 +81,12 @@ Se o servidor usar uma autoridade certificadora própria, informe em `DB_CA` o c
 ### 3. Inicie a aplicação
 
 ```powershell
-npm run build
-npm start
+npm run iniciar
 ```
 
-Abra [localhost:3000](http://localhost:3000), crie uma conta e entre com sua senha. Para desenvolver com recarga automática, use `npm run dev`. Se alterar `PORT`, ajuste também `APP_URL`.
+No VS Code, abra o Explorador e clique em **iniciar** na seção **Scripts NPM** ou pressione **Ctrl + Shift + B**. O comando compila o TypeScript, inicia o servidor e abre o navegador padrão. Se o CalorieTrack já estiver ativo, ele abre a página existente. Para encerrar, pressione Ctrl + C no terminal do servidor.
+
+Para iniciar sem abrir o navegador, execute `npm run build` e depois `npm start`. Acesse [localhost:3000](http://localhost:3000), crie uma conta e entre com sua senha. Para desenvolver com recarga automática, use `npm run dev`. Se alterar `PORT`, ajuste também `APP_URL`.
 
 > [!IMPORTANT]
 > Mantenha o arquivo `.env`, as mensagens em `.mail/`, os certificados privados e os backups fora do Git. Em produção, configure `NODE_ENV=production`, HTTPS, uma origem pública em `APP_URL` e o servidor SMTP.
@@ -107,7 +105,7 @@ As tabelas são criadas automaticamente na primeira inicialização.
 <details>
 <summary>Instalações antigas e particularidades do Windows</summary>
 
-Em bancos MySQL com os nomes antigos em inglês, pare a aplicação, faça um backup e execute [001_portugues.sql](migrations/001_portugues.sql) uma única vez no esquema correto, com privilégios administrativos. O SQLite antigo é atualizado ao abrir o banco.
+Em bancos MySQL com os nomes antigos em inglês, pare a aplicação, faça um backup e execute [001_portugues.sql](migrations/001_portugues.sql) uma única vez no esquema correto, com privilégios administrativos.
 
 O MySQL com `lower_case_table_names=1` exibe as tabelas em minúsculas. No Windows, o início automático opcional exige uma instância previamente configurada em `%LOCALAPPDATA%\CalorieTrack\MySQL\my.ini`, `DB_HOST=127.0.0.1` e `MYSQL_LOCAL_EXE` apontando para `mysqld.exe`. Deixe essa variável ausente ao usar um servidor gerenciado separadamente.
 
@@ -135,7 +133,7 @@ Confira os valores do rótulo antes de salvar. Para produtos rotulados por volum
 | [public/](public/) | Interface responsiva em HTML, CSS e JavaScript |
 | [src/server.ts](src/server.ts) | Configuração e inicialização do servidor |
 | [src/app.ts](src/app.ts) | Rotas Express, validações, autenticação e cálculos |
-| [src/db.ts](src/db.ts) | Consultas parametrizadas com mysql2 e adaptador SQLite |
+| [src/db.ts](src/db.ts) | Consultas parametrizadas e pool de conexões MySQL com mysql2 |
 | [src/food.ts](src/food.ts) | Pesquisa local e integração com o Open Food Facts |
 | [src/mail.ts](src/mail.ts) | Envio por SMTP com Nodemailer e entrega local de teste |
 | [tests/](tests/) | Testes de integração e navegador |
@@ -144,9 +142,17 @@ A aplicação usa bcrypt com custo 12 e JWT em cookie HttpOnly com SameSite Stri
 
 ## Testes
 
+Crie um banco separado uma única vez com a conta administrativa. Ajuste o usuário e o host se necessário.
+
+```sql
+CREATE DATABASE calorie_track_testes CHARACTER SET utf8mb4;
+GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, REFERENCES
+ON calorie_track_testes.* TO 'calorie'@'127.0.0.1';
+```
+
 ```powershell
 npm test
 node tests/browser.cjs
 ```
 
-O primeiro comando compila o TypeScript e executa os testes de API com Supertest. O segundo requer Microsoft Edge e valida o painel em larguras de 390 e 1280 pixels. Ambos usam SQLite em memória, portas locais temporárias e envio de e-mail simulado.
+O primeiro comando compila o TypeScript e executa os testes de API com Supertest. O segundo requer Microsoft Edge e valida o painel em larguras de 390 e 1280 pixels. Ambos usam MySQL no banco exclusivo `calorie_track_testes`, portas locais temporárias e envio de e-mail simulado. Cada cenário desfaz suas gravações ao terminar.

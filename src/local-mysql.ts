@@ -5,9 +5,10 @@ import mysql from 'mysql2/promise'
 import {mysqlOptions} from './db'
 
 // Somente para a instância local configurada explicitamente no Windows.
+/** Testa a conexão e, se a porta recusar a primeira tentativa, inicia o MySQL e aguarda sua disponibilidade. */
 export async function startLocalMysql(){
   const env=process.env
-  if(env.DB_DRIVER!=='mysql'||!env.MYSQL_LOCAL_EXE)return
+  if(!env.MYSQL_LOCAL_EXE)return
   if(process.platform!=='win32'||!env.LOCALAPPDATA||env.DB_HOST!=='127.0.0.1')
     throw Error('Confira a configuração do MySQL local.')
   const config=join(env.LOCALAPPDATA,'CalorieTrack','MySQL','my.ini')
@@ -23,6 +24,7 @@ export async function startLocalMysql(){
       if(attempt===0){
         const child=spawn(env.MYSQL_LOCAL_EXE,['--defaults-file='+config],
           {windowsHide:true,stdio:'ignore',detached:true})
+        // Aguarda o Windows criar o processo ou relatar uma falha antes de tentar conectar novamente.
         await new Promise<void>((resolve,reject)=>{
           child.once('error',reject)
           child.once('spawn',resolve)

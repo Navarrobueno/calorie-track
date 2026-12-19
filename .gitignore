@@ -11,8 +11,9 @@ dist/
 *.sql.gz
 *.sql
 !migrations/*.sql
-.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
 .idea/
 Thumbs.db
 .DS_Store
-*.sqlite*

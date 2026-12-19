@@ -1,0 +1,6 @@
+{
+  "npm.autoDetect": "on",
+  "npm.scriptExplorerAction": "run",
+  "npm.scriptRunner": "npm",
+  "npm.scriptHover": true
+}

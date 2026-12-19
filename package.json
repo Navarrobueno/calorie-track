@@ -4,6 +4,7 @@
   "description": "Diário alimentar em português com busca TACO, painel nutricional e acompanhamento de peso.",
   "main": "dist/server.js",
   "scripts": {
+    "iniciar": "npm run build && node dist/server.js --abrir",
     "test": "npm run build && node --test tests/app.test.cjs",
     "dev": "tsx watch src/server.ts",
     "build": "tsc",

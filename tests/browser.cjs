@@ -1,10 +1,13 @@
 const {chromium}=require('playwright-core')
 const assert=require('node:assert/strict')
-const {connect}=require('../dist/db')
+const {testDatabase}=require('./mysql.cjs')
 const {createApp}=require('../dist/app')
 
+/** Abre o Edge em duas larguras e verifica se as mudanças feitas no painel aparecem também no diário. */
 async function run(){
-  const app=createApp(await connect(':memory:'),'s'.repeat(40),async()=>{},'http://localhost')
+  // Ignora as mensagens de cadastro para que o teste do navegador não envie e-mails reais.
+  const {db,close}=await testDatabase()
+  const app=createApp(db,'s'.repeat(40),async()=>{},'http://localhost')
   const server=app.listen(0,'127.0.0.1')
   let browser
   try{
@@ -13,6 +16,7 @@ async function run(){
       const page=await browser.newPage({viewport:{width,height:840}})
       page.setDefaultTimeout(4000)
       const errors=[]
+      // Acumula erros de JavaScript da página para detectá-los mesmo que o teste consiga continuar.
       page.on('pageerror',e=>errors.push(e.message))
       const url='http://127.0.0.1:'+server.address().port
       const user={name:'Ana',email:'ana'+width+'@example.org',password:'senha1234'}
@@ -32,6 +36,7 @@ async function run(){
       await page.click('[data-period=year]')
       await page.waitForSelector('#chartTitle:has-text("Por mês")')
       assert.equal(await page.locator('.bars button').count(),12)
+      // Compara a largura do documento com a janela para detectar rolagem horizontal da página.
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
       await page.click('[data-period=day]')
       await page.waitForSelector('#chartTitle:has-text("Por refeição")')
@@ -47,6 +52,8 @@ async function run(){
   } finally {
     await browser?.close()
     server.close()
+    await close()
   }
 }
+// Relata falhas do navegador e devolve um código de erro ao processo que iniciou os testes.
 run().catch(err=>{console.error(err);process.exitCode=1})
