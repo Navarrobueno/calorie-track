@@ -1,0 +1,37 @@
+{
+  "name": "calorie-track",
+  "version": "1.0.0",
+  "description": "Diário alimentar em português com busca TACO, painel nutricional e acompanhamento de peso.",
+  "main": "dist/server.js",
+  "scripts": {
+    "test": "npm run build && node --test tests/app.test.cjs",
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "mail:check": "npm run build && node dist/check-mail.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.27.0",
+    "nodemailer": "^10.6.8"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.19.5",
+    "@types/nodemailer": "^8.0.2",
+    "playwright-core": "^1.66.1",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}

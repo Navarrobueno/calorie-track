@@ -1,0 +1,4076 @@
+[
+  {
+    "food": "Arroz, integral, cozido",
+    "kcal": 123.535,
+    "protein": 2.588,
+    "carbs": 25.81,
+    "fat": 1
+  },
+  {
+    "food": "Arroz, integral, cru",
+    "kcal": 359.678,
+    "protein": 7.323,
+    "carbs": 77.451,
+    "fat": 1.865
+  },
+  {
+    "food": "Arroz, tipo 1, cozido",
+    "kcal": 128.258,
+    "protein": 2.521,
+    "carbs": 28.06,
+    "fat": 0.227
+  },
+  {
+    "food": "Arroz, tipo 1, cru",
+    "kcal": 357.789,
+    "protein": 7.159,
+    "carbs": 78.76,
+    "fat": 0.335
+  },
+  {
+    "food": "Arroz, tipo 2, cozido",
+    "kcal": 130.12,
+    "protein": 2.568,
+    "carbs": 28.193,
+    "fat": 0.362
+  },
+  {
+    "food": "Arroz, tipo 2, cru",
+    "kcal": 358.117,
+    "protein": 7.242,
+    "carbs": 78.881,
+    "fat": 0.276
+  },
+  {
+    "food": "Aveia, flocos, crua",
+    "kcal": 393.823,
+    "protein": 13.921,
+    "carbs": 66.636,
+    "fat": 8.497
+  },
+  {
+    "food": "Biscoito, doce, maisena",
+    "kcal": 442.819,
+    "protein": 8.073,
+    "carbs": 75.234,
+    "fat": 11.967
+  },
+  {
+    "food": "Biscoito, doce, recheado com chocolate",
+    "kcal": 471.825,
+    "protein": 6.397,
+    "carbs": 70.549,
+    "fat": 19.583
+  },
+  {
+    "food": "Biscoito, doce, recheado com morango",
+    "kcal": 471.175,
+    "protein": 5.72,
+    "carbs": 71.014,
+    "fat": 19.573
+  },
+  {
+    "food": "Biscoito, doce, wafer, recheado de chocolate",
+    "kcal": 502.457,
+    "protein": 5.565,
+    "carbs": 67.535,
+    "fat": 24.673
+  },
+  {
+    "food": "Biscoito, doce, wafer, recheado de morango",
+    "kcal": 513.446,
+    "protein": 4.517,
+    "carbs": 67.353,
+    "fat": 26.4
+  },
+  {
+    "food": "Biscoito, salgado, cream cracker",
+    "kcal": 431.732,
+    "protein": 10.055,
+    "carbs": 68.732,
+    "fat": 14.437
+  },
+  {
+    "food": "Bolo, mistura para",
+    "kcal": 418.633,
+    "protein": 6.159,
+    "carbs": 84.714,
+    "fat": 6.127
+  },
+  {
+    "food": "Bolo, pronto, aipim",
+    "kcal": 323.852,
+    "protein": 4.417,
+    "carbs": 47.864,
+    "fat": 12.748
+  },
+  {
+    "food": "Bolo, pronto, chocolate",
+    "kcal": 410.014,
+    "protein": 6.223,
+    "carbs": 54.718,
+    "fat": 18.472
+  },
+  {
+    "food": "Bolo, pronto, coco",
+    "kcal": 333.438,
+    "protein": 5.667,
+    "carbs": 52.276,
+    "fat": 11.296
+  },
+  {
+    "food": "Bolo, pronto, milho",
+    "kcal": 311.387,
+    "protein": 4.804,
+    "carbs": 45.109,
+    "fat": 12.415
+  },
+  {
+    "food": "Canjica, branca, crua",
+    "kcal": 357.603,
+    "protein": 7.2,
+    "carbs": 78.061,
+    "fat": 0.971
+  },
+  {
+    "food": "Canjica, com leite integral",
+    "kcal": 112.457,
+    "protein": 2.361,
+    "carbs": 23.628,
+    "fat": 1.244
+  },
+  {
+    "food": "Cereais, milho, flocos, com sal",
+    "kcal": 369.6,
+    "protein": 7.292,
+    "carbs": 80.835,
+    "fat": 1.603
+  },
+  {
+    "food": "Cereais, milho, flocos, sem sal",
+    "kcal": 363.338,
+    "protein": 6.875,
+    "carbs": 80.448,
+    "fat": 1.183
+  },
+  {
+    "food": "Cereais, mingau, milho, infantil",
+    "kcal": 394.428,
+    "protein": 6.431,
+    "carbs": 87.266,
+    "fat": 1.093
+  },
+  {
+    "food": "Cereais, mistura para vitamina, trigo, cevada e aveia",
+    "kcal": 381.133,
+    "protein": 8.896,
+    "carbs": 81.618,
+    "fat": 2.12
+  },
+  {
+    "food": "Cereal matinal, milho",
+    "kcal": 365.354,
+    "protein": 7.156,
+    "carbs": 83.824,
+    "fat": 0.957
+  },
+  {
+    "food": "Cereal matinal, milho, açúcar",
+    "kcal": 376.555,
+    "protein": 4.743,
+    "carbs": 88.841,
+    "fat": 0.667
+  },
+  {
+    "food": "Creme de arroz, pó",
+    "kcal": 386.001,
+    "protein": 7.027,
+    "carbs": 83.869,
+    "fat": 1.226
+  },
+  {
+    "food": "Creme de milho, pó",
+    "kcal": 333.034,
+    "protein": 4.821,
+    "carbs": 86.148,
+    "fat": 1.639
+  },
+  {
+    "food": "Curau, milho verde",
+    "kcal": 78.434,
+    "protein": 2.361,
+    "carbs": 13.944,
+    "fat": 1.637
+  },
+  {
+    "food": "Curau, milho verde, mistura para",
+    "kcal": 402.287,
+    "protein": 2.223,
+    "carbs": 79.816,
+    "fat": 13.371
+  },
+  {
+    "food": "Farinha, de arroz, enriquecida",
+    "kcal": 363.056,
+    "protein": 1.269,
+    "carbs": 85.504,
+    "fat": 0.3
+  },
+  {
+    "food": "Farinha, de centeio, integral",
+    "kcal": 335.778,
+    "protein": 12.515,
+    "carbs": 73.298,
+    "fat": 1.753
+  },
+  {
+    "food": "Farinha, de milho, amarela",
+    "kcal": 350.587,
+    "protein": 7.188,
+    "carbs": 79.079,
+    "fat": 1.467
+  },
+  {
+    "food": "Farinha, de rosca",
+    "kcal": 370.578,
+    "protein": 11.381,
+    "carbs": 75.786,
+    "fat": 1.463
+  },
+  {
+    "food": "Farinha, de trigo",
+    "kcal": 360.473,
+    "protein": 9.791,
+    "carbs": 75.093,
+    "fat": 1.367
+  },
+  {
+    "food": "Farinha, láctea, de cereais",
+    "kcal": 414.851,
+    "protein": 11.879,
+    "carbs": 77.771,
+    "fat": 5.79
+  },
+  {
+    "food": "Lasanha, massa fresca, cozida",
+    "kcal": 163.764,
+    "protein": 5.813,
+    "carbs": 32.522,
+    "fat": 1.158
+  },
+  {
+    "food": "Lasanha, massa fresca, crua",
+    "kcal": 220.306,
+    "protein": 7.008,
+    "carbs": 45.058,
+    "fat": 1.338
+  },
+  {
+    "food": "Macarrão, instantâneo",
+    "kcal": 435.865,
+    "protein": 8.792,
+    "carbs": 62.432,
+    "fat": 17.237
+  },
+  {
+    "food": "Macarrão, trigo, cru",
+    "kcal": 371.123,
+    "protein": 9.996,
+    "carbs": 77.944,
+    "fat": 1.303
+  },
+  {
+    "food": "Macarrão, trigo, cru, com ovos",
+    "kcal": 370.567,
+    "protein": 10.321,
+    "carbs": 76.623,
+    "fat": 1.97
+  },
+  {
+    "food": "Milho, amido, cru",
+    "kcal": 361.367,
+    "protein": 0.598,
+    "carbs": 87.149,
+    "fat": 0
+  },
+  {
+    "food": "Milho, fubá, cru",
+    "kcal": 353.482,
+    "protein": 7.214,
+    "carbs": 78.873,
+    "fat": 1.903
+  },
+  {
+    "food": "Milho, verde, cru",
+    "kcal": 138.167,
+    "protein": 6.59,
+    "carbs": 28.556,
+    "fat": 0.609
+  },
+  {
+    "food": "Milho, verde, enlatado, drenado",
+    "kcal": 97.565,
+    "protein": 3.228,
+    "carbs": 17.135,
+    "fat": 2.353
+  },
+  {
+    "food": "Mingau tradicional, pó",
+    "kcal": 373.421,
+    "protein": 0.583,
+    "carbs": 89.337,
+    "fat": 0.37
+  },
+  {
+    "food": "Pamonha, barra para cozimento, pré-cozida",
+    "kcal": 171.219,
+    "protein": 2.552,
+    "carbs": 30.685,
+    "fat": 4.85
+  },
+  {
+    "food": "Pão, aveia, forma",
+    "kcal": 343.085,
+    "protein": 12.35,
+    "carbs": 59.567,
+    "fat": 5.693
+  },
+  {
+    "food": "Pão, de soja",
+    "kcal": 308.726,
+    "protein": 11.343,
+    "carbs": 56.51,
+    "fat": 3.58
+  },
+  {
+    "food": "Pão, glúten, forma",
+    "kcal": 252.994,
+    "protein": 11.951,
+    "carbs": 44.119,
+    "fat": 2.727
+  },
+  {
+    "food": "Pão, milho, forma",
+    "kcal": 292.013,
+    "protein": 8.303,
+    "carbs": 56.397,
+    "fat": 3.11
+  },
+  {
+    "food": "Pão, trigo, forma, integral",
+    "kcal": 253.194,
+    "protein": 9.425,
+    "carbs": 49.941,
+    "fat": 3.653
+  },
+  {
+    "food": "Pão, trigo, francês",
+    "kcal": 299.81,
+    "protein": 7.954,
+    "carbs": 58.646,
+    "fat": 3.103
+  },
+  {
+    "food": "Pão, trigo, sovado",
+    "kcal": 310.965,
+    "protein": 8.398,
+    "carbs": 61.452,
+    "fat": 2.84
+  },
+  {
+    "food": "Pastel, de carne, cru",
+    "kcal": 288.702,
+    "protein": 10.741,
+    "carbs": 42.017,
+    "fat": 8.793
+  },
+  {
+    "food": "Pastel, de carne, frito",
+    "kcal": 388.375,
+    "protein": 10.104,
+    "carbs": 43.768,
+    "fat": 20.137
+  },
+  {
+    "food": "Pastel, de queijo, cru",
+    "kcal": 308.474,
+    "protein": 9.853,
+    "carbs": 45.948,
+    "fat": 9.635
+  },
+  {
+    "food": "Pastel, de queijo, frito",
+    "kcal": 422.112,
+    "protein": 8.71,
+    "carbs": 48.133,
+    "fat": 22.67
+  },
+  {
+    "food": "Pastel, massa, crua",
+    "kcal": 310.203,
+    "protein": 6.903,
+    "carbs": 57.38,
+    "fat": 5.477
+  },
+  {
+    "food": "Pastel, massa, frita",
+    "kcal": 569.672,
+    "protein": 6.019,
+    "carbs": 49.343,
+    "fat": 40.86
+  },
+  {
+    "food": "Pipoca, com óleo de soja, sem sal",
+    "kcal": 448.334,
+    "protein": 9.927,
+    "carbs": 70.313,
+    "fat": 15.941
+  },
+  {
+    "food": "Polenta, pré-cozida",
+    "kcal": 102.741,
+    "protein": 2.292,
+    "carbs": 23.312,
+    "fat": 0.303
+  },
+  {
+    "food": "Torrada, pão francês",
+    "kcal": 377.422,
+    "protein": 10.524,
+    "carbs": 74.556,
+    "fat": 3.301
+  },
+  {
+    "food": "Abóbora, cabotian, cozida",
+    "kcal": 48.044,
+    "protein": 1.444,
+    "carbs": 10.761,
+    "fat": 0.729
+  },
+  {
+    "food": "Abóbora, cabotian, crua",
+    "kcal": 38.599,
+    "protein": 1.746,
+    "carbs": 8.36,
+    "fat": 0.537
+  },
+  {
+    "food": "Abóbora, menina brasileira, crua",
+    "kcal": 13.606,
+    "protein": 0.609,
+    "carbs": 3.301,
+    "fat": 0
+  },
+  {
+    "food": "Abóbora, moranga, crua",
+    "kcal": 12.364,
+    "protein": 0.96,
+    "carbs": 2.667,
+    "fat": 0.06
+  },
+  {
+    "food": "Abóbora, moranga, refogada",
+    "kcal": 29.004,
+    "protein": 0.394,
+    "carbs": 5.982,
+    "fat": 0.799
+  },
+  {
+    "food": "Abóbora, pescoço, crua",
+    "kcal": 24.466,
+    "protein": 0.671,
+    "carbs": 6.123,
+    "fat": 0.116
+  },
+  {
+    "food": "Abobrinha, italiana, cozida",
+    "kcal": 15.039,
+    "protein": 1.125,
+    "carbs": 2.977,
+    "fat": 0.199
+  },
+  {
+    "food": "Abobrinha, italiana, crua",
+    "kcal": 19.279,
+    "protein": 1.141,
+    "carbs": 4.292,
+    "fat": 0.14
+  },
+  {
+    "food": "Abobrinha, italiana, refogada",
+    "kcal": 24.43,
+    "protein": 1.069,
+    "carbs": 4.187,
+    "fat": 0.821
+  },
+  {
+    "food": "Abobrinha, paulista, crua",
+    "kcal": 30.811,
+    "protein": 0.64,
+    "carbs": 7.867,
+    "fat": 0.139
+  },
+  {
+    "food": "Acelga, crua",
+    "kcal": 20.942,
+    "protein": 1.444,
+    "carbs": 4.631,
+    "fat": 0.106
+  },
+  {
+    "food": "Agrião, cru",
+    "kcal": 16.579,
+    "protein": 2.688,
+    "carbs": 2.252,
+    "fat": 0.237
+  },
+  {
+    "food": "Aipo, cru",
+    "kcal": 19.091,
+    "protein": 0.758,
+    "carbs": 4.272,
+    "fat": 0.069
+  },
+  {
+    "food": "Alface, americana, crua",
+    "kcal": 8.795,
+    "protein": 0.608,
+    "carbs": 1.745,
+    "fat": 0.129
+  },
+  {
+    "food": "Alface, crespa, crua",
+    "kcal": 10.681,
+    "protein": 1.348,
+    "carbs": 1.696,
+    "fat": 0.16
+  },
+  {
+    "food": "Alface, lisa, crua",
+    "kcal": 13.821,
+    "protein": 1.688,
+    "carbs": 2.428,
+    "fat": 0.123
+  },
+  {
+    "food": "Alface, roxa, crua",
+    "kcal": 12.717,
+    "protein": 0.906,
+    "carbs": 2.493,
+    "fat": 0.192
+  },
+  {
+    "food": "Alfavaca, crua",
+    "kcal": 29.184,
+    "protein": 2.658,
+    "carbs": 5.241,
+    "fat": 0.476
+  },
+  {
+    "food": "Alho, cru",
+    "kcal": 113.13,
+    "protein": 7.011,
+    "carbs": 23.906,
+    "fat": 0.22
+  },
+  {
+    "food": "Alho-poró, cru",
+    "kcal": 31.508,
+    "protein": 1.413,
+    "carbs": 6.878,
+    "fat": 0.14
+  },
+  {
+    "food": "Almeirão, cru",
+    "kcal": 18.034,
+    "protein": 1.768,
+    "carbs": 3.335,
+    "fat": 0.217
+  },
+  {
+    "food": "Almeirão, refogado",
+    "kcal": 65.082,
+    "protein": 1.704,
+    "carbs": 5.701,
+    "fat": 4.847
+  },
+  {
+    "food": "Batata, baroa, cozida",
+    "kcal": 80.12,
+    "protein": 0.852,
+    "carbs": 18.948,
+    "fat": 0.166
+  },
+  {
+    "food": "Batata, baroa, crua",
+    "kcal": 100.985,
+    "protein": 1.047,
+    "carbs": 23.983,
+    "fat": 0.17
+  },
+  {
+    "food": "Batata, doce, cozida",
+    "kcal": 76.76,
+    "protein": 0.642,
+    "carbs": 18.422,
+    "fat": 0.088
+  },
+  {
+    "food": "Batata, doce, crua",
+    "kcal": 118.241,
+    "protein": 1.257,
+    "carbs": 28.196,
+    "fat": 0.133
+  },
+  {
+    "food": "Batata, frita, tipo chips, industrializada",
+    "kcal": 542.735,
+    "protein": 5.583,
+    "carbs": 51.222,
+    "fat": 36.615
+  },
+  {
+    "food": "Batata, inglesa, cozida",
+    "kcal": 51.588,
+    "protein": 1.165,
+    "carbs": 11.944,
+    "fat": 0
+  },
+  {
+    "food": "Batata, inglesa, crua",
+    "kcal": 64.37,
+    "protein": 1.772,
+    "carbs": 14.688,
+    "fat": 0
+  },
+  {
+    "food": "Batata, inglesa, frita",
+    "kcal": 267.157,
+    "protein": 4.967,
+    "carbs": 35.64,
+    "fat": 13.109
+  },
+  {
+    "food": "Batata, inglesa, sauté",
+    "kcal": 67.888,
+    "protein": 1.292,
+    "carbs": 14.093,
+    "fat": 0.896
+  },
+  {
+    "food": "Berinjela, cozida",
+    "kcal": 18.845,
+    "protein": 0.677,
+    "carbs": 4.468,
+    "fat": 0.148
+  },
+  {
+    "food": "Berinjela, crua",
+    "kcal": 19.628,
+    "protein": 1.221,
+    "carbs": 4.429,
+    "fat": 0.1
+  },
+  {
+    "food": "Beterraba, cozida",
+    "kcal": 32.154,
+    "protein": 1.294,
+    "carbs": 7.235,
+    "fat": 0.093
+  },
+  {
+    "food": "Beterraba, crua",
+    "kcal": 48.829,
+    "protein": 1.946,
+    "carbs": 11.111,
+    "fat": 0.09
+  },
+  {
+    "food": "Biscoito, polvilho doce",
+    "kcal": 437.549,
+    "protein": 1.292,
+    "carbs": 80.535,
+    "fat": 12.249
+  },
+  {
+    "food": "Brócolis, cozido",
+    "kcal": 24.636,
+    "protein": 2.133,
+    "carbs": 4.367,
+    "fat": 0.459
+  },
+  {
+    "food": "Brócolis, cru",
+    "kcal": 25.495,
+    "protein": 3.645,
+    "carbs": 4.025,
+    "fat": 0.267
+  },
+  {
+    "food": "Cará, cozido",
+    "kcal": 77.585,
+    "protein": 1.529,
+    "carbs": 18.852,
+    "fat": 0.112
+  },
+  {
+    "food": "Cará, cru",
+    "kcal": 95.633,
+    "protein": 2.283,
+    "carbs": 22.954,
+    "fat": 0.137
+  },
+  {
+    "food": "Caruru, cru",
+    "kcal": 34.032,
+    "protein": 3.2,
+    "carbs": 5.974,
+    "fat": 0.585
+  },
+  {
+    "food": "Catalonha, crua",
+    "kcal": 23.888,
+    "protein": 1.869,
+    "carbs": 4.752,
+    "fat": 0.282
+  },
+  {
+    "food": "Catalonha, refogada",
+    "kcal": 63.449,
+    "protein": 1.95,
+    "carbs": 4.809,
+    "fat": 4.806
+  },
+  {
+    "food": "Cebola, crua",
+    "kcal": 39.42,
+    "protein": 1.71,
+    "carbs": 8.853,
+    "fat": 0.08
+  },
+  {
+    "food": "Cebolinha, crua",
+    "kcal": 19.516,
+    "protein": 1.866,
+    "carbs": 3.371,
+    "fat": 0.35
+  },
+  {
+    "food": "Cenoura, cozida",
+    "kcal": 29.862,
+    "protein": 0.848,
+    "carbs": 6.687,
+    "fat": 0.218
+  },
+  {
+    "food": "Cenoura, crua",
+    "kcal": 34.135,
+    "protein": 1.322,
+    "carbs": 7.66,
+    "fat": 0.173
+  },
+  {
+    "food": "Chicória, crua",
+    "kcal": 13.837,
+    "protein": 1.138,
+    "carbs": 2.853,
+    "fat": 0.143
+  },
+  {
+    "food": "Chuchu, cozido",
+    "kcal": 18.54,
+    "protein": 0.415,
+    "carbs": 4.793,
+    "fat": 0
+  },
+  {
+    "food": "Chuchu, cru",
+    "kcal": 16.979,
+    "protein": 0.699,
+    "carbs": 4.137,
+    "fat": 0.06
+  },
+  {
+    "food": "Coentro, folhas desidratadas",
+    "kcal": 309.071,
+    "protein": 20.875,
+    "carbs": 47.955,
+    "fat": 10.387
+  },
+  {
+    "food": "Couve, manteiga, crua",
+    "kcal": 27.057,
+    "protein": 2.873,
+    "carbs": 4.333,
+    "fat": 0.547
+  },
+  {
+    "food": "Couve, manteiga, refogada",
+    "kcal": 90.345,
+    "protein": 1.667,
+    "carbs": 8.708,
+    "fat": 6.594
+  },
+  {
+    "food": "Couve-flor, crua",
+    "kcal": 22.563,
+    "protein": 1.906,
+    "carbs": 4.518,
+    "fat": 0.213
+  },
+  {
+    "food": "Couve-flor, cozida",
+    "kcal": 19.114,
+    "protein": 1.24,
+    "carbs": 3.875,
+    "fat": 0.269
+  },
+  {
+    "food": "Espinafre, Nova Zelândia, cru",
+    "kcal": 16.096,
+    "protein": 1.996,
+    "carbs": 2.574,
+    "fat": 0.243
+  },
+  {
+    "food": "Espinafre, Nova Zelândia, refogado",
+    "kcal": 67.254,
+    "protein": 2.719,
+    "carbs": 4.239,
+    "fat": 5.435
+  },
+  {
+    "food": "Farinha, de mandioca, crua",
+    "kcal": 360.87,
+    "protein": 1.554,
+    "carbs": 87.899,
+    "fat": 0.277
+  },
+  {
+    "food": "Farinha, de mandioca, torrada",
+    "kcal": 365.269,
+    "protein": 1.229,
+    "carbs": 89.194,
+    "fat": 0.287
+  },
+  {
+    "food": "Farinha, de puba",
+    "kcal": 360.18,
+    "protein": 1.617,
+    "carbs": 87.285,
+    "fat": 0.469
+  },
+  {
+    "food": "Fécula, de mandioca",
+    "kcal": 330.851,
+    "protein": 0.521,
+    "carbs": 81.149,
+    "fat": 0.283
+  },
+  {
+    "food": "Feijão, broto, cru",
+    "kcal": 38.723,
+    "protein": 4.167,
+    "carbs": 7.758,
+    "fat": 0.103
+  },
+  {
+    "food": "Inhame, cru",
+    "kcal": 96.7,
+    "protein": 2.051,
+    "carbs": 23.233,
+    "fat": 0.213
+  },
+  {
+    "food": "Jiló, cru",
+    "kcal": 27.365,
+    "protein": 1.402,
+    "carbs": 6.191,
+    "fat": 0.22
+  },
+  {
+    "food": "Jurubeba, crua",
+    "kcal": 125.812,
+    "protein": 4.412,
+    "carbs": 23.059,
+    "fat": 3.91
+  },
+  {
+    "food": "Mandioca, cozida",
+    "kcal": 125.358,
+    "protein": 0.575,
+    "carbs": 30.09,
+    "fat": 0.298
+  },
+  {
+    "food": "Mandioca, crua",
+    "kcal": 151.417,
+    "protein": 1.13,
+    "carbs": 36.17,
+    "fat": 0.3
+  },
+  {
+    "food": "Mandioca, farofa, temperada",
+    "kcal": 405.694,
+    "protein": 2.063,
+    "carbs": 80.304,
+    "fat": 9.12
+  },
+  {
+    "food": "Mandioca, frita",
+    "kcal": 300.055,
+    "protein": 1.381,
+    "carbs": 50.251,
+    "fat": 11.195
+  },
+  {
+    "food": "Manjericão, cru",
+    "kcal": 21.148,
+    "protein": 1.986,
+    "carbs": 3.644,
+    "fat": 0.393
+  },
+  {
+    "food": "Maxixe, cru",
+    "kcal": 13.747,
+    "protein": 1.391,
+    "carbs": 2.729,
+    "fat": 0.073
+  },
+  {
+    "food": "Mostarda, folha, crua",
+    "kcal": 18.107,
+    "protein": 2.11,
+    "carbs": 3.237,
+    "fat": 0.168
+  },
+  {
+    "food": "Nhoque, batata, cozido",
+    "kcal": 180.775,
+    "protein": 5.858,
+    "carbs": 36.78,
+    "fat": 1.943
+  },
+  {
+    "food": "Nabo, cru",
+    "kcal": 18.187,
+    "protein": 1.203,
+    "carbs": 4.147,
+    "fat": 0.053
+  },
+  {
+    "food": "Palmito, Juçara, em conserva",
+    "kcal": 23.2,
+    "protein": 1.792,
+    "carbs": 4.328,
+    "fat": 0.403
+  },
+  {
+    "food": "Palmito, pupunha, em conserva",
+    "kcal": 29.432,
+    "protein": 2.458,
+    "carbs": 5.509,
+    "fat": 0.45
+  },
+  {
+    "food": "Pão, de queijo, assado",
+    "kcal": 363.078,
+    "protein": 5.121,
+    "carbs": 34.242,
+    "fat": 24.567
+  },
+  {
+    "food": "Pão, de queijo, cru",
+    "kcal": 294.538,
+    "protein": 3.648,
+    "carbs": 38.512,
+    "fat": 13.989
+  },
+  {
+    "food": "Pepino, cru",
+    "kcal": 9.534,
+    "protein": 0.87,
+    "carbs": 2.037,
+    "fat": 0
+  },
+  {
+    "food": "Pimentão, amarelo, cru",
+    "kcal": 27.927,
+    "protein": 1.225,
+    "carbs": 5.962,
+    "fat": 0.437
+  },
+  {
+    "food": "Pimentão, verde, cru",
+    "kcal": 21.286,
+    "protein": 1.051,
+    "carbs": 4.893,
+    "fat": 0.15
+  },
+  {
+    "food": "Pimentão, vermelho, cru",
+    "kcal": 23.281,
+    "protein": 1.04,
+    "carbs": 5.467,
+    "fat": 0.147
+  },
+  {
+    "food": "Polvilho, doce",
+    "kcal": 351.227,
+    "protein": 0.43,
+    "carbs": 86.773,
+    "fat": 0
+  },
+  {
+    "food": "Quiabo, cru",
+    "kcal": 29.939,
+    "protein": 1.919,
+    "carbs": 6.374,
+    "fat": 0.299
+  },
+  {
+    "food": "Rabanete, cru",
+    "kcal": 13.738,
+    "protein": 1.391,
+    "carbs": 2.725,
+    "fat": 0.073
+  },
+  {
+    "food": "Repolho, branco, cru",
+    "kcal": 17.119,
+    "protein": 0.877,
+    "carbs": 3.86,
+    "fat": 0.143
+  },
+  {
+    "food": "Repolho, roxo, cru",
+    "kcal": 30.908,
+    "protein": 1.908,
+    "carbs": 7.204,
+    "fat": 0.064
+  },
+  {
+    "food": "Repolho, roxo, refogado",
+    "kcal": 41.774,
+    "protein": 1.802,
+    "carbs": 7.562,
+    "fat": 1.24
+  },
+  {
+    "food": "Rúcula, crua",
+    "kcal": 13.133,
+    "protein": 1.767,
+    "carbs": 2.22,
+    "fat": 0.107
+  },
+  {
+    "food": "Salsa, crua",
+    "kcal": 33.424,
+    "protein": 3.257,
+    "carbs": 5.706,
+    "fat": 0.61
+  },
+  {
+    "food": "Seleta de legumes, enlatada",
+    "kcal": 56.534,
+    "protein": 3.42,
+    "carbs": 12.67,
+    "fat": 0.353
+  },
+  {
+    "food": "Serralha, crua",
+    "kcal": 30.398,
+    "protein": 2.673,
+    "carbs": 4.947,
+    "fat": 0.743
+  },
+  {
+    "food": "Taioba, crua",
+    "kcal": 34.209,
+    "protein": 2.896,
+    "carbs": 5.43,
+    "fat": 0.927
+  },
+  {
+    "food": "Tomate, com semente, cru",
+    "kcal": 15.335,
+    "protein": 1.098,
+    "carbs": 3.139,
+    "fat": 0.173
+  },
+  {
+    "food": "Tomate, extrato",
+    "kcal": 60.933,
+    "protein": 2.435,
+    "carbs": 14.959,
+    "fat": 0.19
+  },
+  {
+    "food": "Tomate, molho industrializado",
+    "kcal": 38.447,
+    "protein": 1.375,
+    "carbs": 7.712,
+    "fat": 0.903
+  },
+  {
+    "food": "Tomate, purê",
+    "kcal": 27.937,
+    "protein": 1.362,
+    "carbs": 6.894,
+    "fat": 0
+  },
+  {
+    "food": "Tomate, salada",
+    "kcal": 20.547,
+    "protein": 0.81,
+    "carbs": 5.118,
+    "fat": 0
+  },
+  {
+    "food": "Vagem, crua",
+    "kcal": 24.898,
+    "protein": 1.786,
+    "carbs": 5.347,
+    "fat": 0.173
+  },
+  {
+    "food": "Abacate, cru",
+    "kcal": 96.155,
+    "protein": 1.239,
+    "carbs": 6.031,
+    "fat": 8.397
+  },
+  {
+    "food": "Abacaxi, cru",
+    "kcal": 48.322,
+    "protein": 0.859,
+    "carbs": 12.335,
+    "fat": 0.123
+  },
+  {
+    "food": "Abacaxi, polpa, congelada",
+    "kcal": 30.592,
+    "protein": 0.467,
+    "carbs": 7.799,
+    "fat": 0.113
+  },
+  {
+    "food": "Abiu, cru",
+    "kcal": 62.424,
+    "protein": 0.833,
+    "carbs": 14.927,
+    "fat": 0.703
+  },
+  {
+    "food": "Açaí, polpa, com xarope de guaraná e glucose",
+    "kcal": 110.298,
+    "protein": 0.721,
+    "carbs": 21.455,
+    "fat": 3.66
+  },
+  {
+    "food": "Açaí, polpa, congelada",
+    "kcal": 58.045,
+    "protein": 0.798,
+    "carbs": 6.208,
+    "fat": 3.944
+  },
+  {
+    "food": "Acerola, crua",
+    "kcal": 33.462,
+    "protein": 0.906,
+    "carbs": 7.966,
+    "fat": 0.208
+  },
+  {
+    "food": "Acerola, polpa, congelada",
+    "kcal": 21.937,
+    "protein": 0.592,
+    "carbs": 5.541,
+    "fat": 0
+  },
+  {
+    "food": "Ameixa, calda, enlatada",
+    "kcal": 182.847,
+    "protein": 0.408,
+    "carbs": 46.893,
+    "fat": 0
+  },
+  {
+    "food": "Ameixa, crua",
+    "kcal": 52.542,
+    "protein": 0.772,
+    "carbs": 13.852,
+    "fat": 0
+  },
+  {
+    "food": "Ameixa, em calda, enlatada, drenada",
+    "kcal": 177.359,
+    "protein": 1.025,
+    "carbs": 47.658,
+    "fat": 0.28
+  },
+  {
+    "food": "Atemóia, crua",
+    "kcal": 96.972,
+    "protein": 0.971,
+    "carbs": 25.332,
+    "fat": 0.3
+  },
+  {
+    "food": "Banana, da terra, crua",
+    "kcal": 128.024,
+    "protein": 1.435,
+    "carbs": 33.665,
+    "fat": 0.24
+  },
+  {
+    "food": "Banana, doce em barra",
+    "kcal": 280.105,
+    "protein": 2.169,
+    "carbs": 75.667,
+    "fat": 0.05
+  },
+  {
+    "food": "Banana, figo, crua",
+    "kcal": 105.083,
+    "protein": 1.131,
+    "carbs": 27.804,
+    "fat": 0.142
+  },
+  {
+    "food": "Banana, maçã, crua",
+    "kcal": 86.805,
+    "protein": 1.754,
+    "carbs": 22.336,
+    "fat": 0.06
+  },
+  {
+    "food": "Banana, nanica, crua",
+    "kcal": 91.529,
+    "protein": 1.399,
+    "carbs": 23.848,
+    "fat": 0.117
+  },
+  {
+    "food": "Banana, ouro, crua",
+    "kcal": 112.366,
+    "protein": 1.482,
+    "carbs": 29.341,
+    "fat": 0.21
+  },
+  {
+    "food": "Banana, pacova, crua",
+    "kcal": 77.91,
+    "protein": 1.227,
+    "carbs": 20.313,
+    "fat": 0.079
+  },
+  {
+    "food": "Banana, prata, crua",
+    "kcal": 98.25,
+    "protein": 1.268,
+    "carbs": 25.957,
+    "fat": 0.065
+  },
+  {
+    "food": "Cacau, cru",
+    "kcal": 74.291,
+    "protein": 0.954,
+    "carbs": 19.411,
+    "fat": 0.144
+  },
+  {
+    "food": "Cajá-Manga, cru",
+    "kcal": 45.581,
+    "protein": 1.279,
+    "carbs": 11.434,
+    "fat": 0
+  },
+  {
+    "food": "Cajá, polpa, congelada",
+    "kcal": 26.332,
+    "protein": 0.59,
+    "carbs": 6.374,
+    "fat": 0.168
+  },
+  {
+    "food": "Caju, cru",
+    "kcal": 43.065,
+    "protein": 0.971,
+    "carbs": 10.289,
+    "fat": 0.33
+  },
+  {
+    "food": "Caju, polpa, congelada",
+    "kcal": 36.569,
+    "protein": 0.481,
+    "carbs": 9.351,
+    "fat": 0.154
+  },
+  {
+    "food": "Caju, suco concentrado, envasado",
+    "kcal": 45.109,
+    "protein": 0.404,
+    "carbs": 10.734,
+    "fat": 0.2
+  },
+  {
+    "food": "Caqui, chocolate, cru",
+    "kcal": 71.35,
+    "protein": 0.356,
+    "carbs": 19.326,
+    "fat": 0.069
+  },
+  {
+    "food": "Carambola, crua",
+    "kcal": 45.741,
+    "protein": 0.871,
+    "carbs": 11.482,
+    "fat": 0.177
+  },
+  {
+    "food": "Ciriguela, crua",
+    "kcal": 75.594,
+    "protein": 1.398,
+    "carbs": 18.857,
+    "fat": 0.36
+  },
+  {
+    "food": "Cupuaçu, cru",
+    "kcal": 49.423,
+    "protein": 1.16,
+    "carbs": 10.434,
+    "fat": 0.951
+  },
+  {
+    "food": "Cupuaçu, polpa, congelada",
+    "kcal": 48.797,
+    "protein": 0.844,
+    "carbs": 11.387,
+    "fat": 0.594
+  },
+  {
+    "food": "Figo, cru",
+    "kcal": 41.447,
+    "protein": 0.967,
+    "carbs": 10.246,
+    "fat": 0.157
+  },
+  {
+    "food": "Figo, enlatado, em calda",
+    "kcal": 184.361,
+    "protein": 0.562,
+    "carbs": 50.338,
+    "fat": 0.15
+  },
+  {
+    "food": "Fruta-pão, crua",
+    "kcal": 67.046,
+    "protein": 1.081,
+    "carbs": 17.174,
+    "fat": 0.189
+  },
+  {
+    "food": "Goiaba, branca, com casca, crua",
+    "kcal": 51.738,
+    "protein": 0.899,
+    "carbs": 12.401,
+    "fat": 0.487
+  },
+  {
+    "food": "Goiaba, doce em pasta",
+    "kcal": 268.96,
+    "protein": 0.58,
+    "carbs": 74.124,
+    "fat": 0
+  },
+  {
+    "food": "Goiaba, doce, cascão",
+    "kcal": 285.588,
+    "protein": 0.415,
+    "carbs": 78.703,
+    "fat": 0.103
+  },
+  {
+    "food": "Goiaba, vermelha, com casca, crua",
+    "kcal": 54.17,
+    "protein": 1.087,
+    "carbs": 13.01,
+    "fat": 0.44
+  },
+  {
+    "food": "Graviola, crua",
+    "kcal": 61.622,
+    "protein": 0.846,
+    "carbs": 15.839,
+    "fat": 0.21
+  },
+  {
+    "food": "Graviola, polpa, congelada",
+    "kcal": 38.274,
+    "protein": 0.567,
+    "carbs": 9.783,
+    "fat": 0.138
+  },
+  {
+    "food": "Jabuticaba, crua",
+    "kcal": 58.053,
+    "protein": 0.613,
+    "carbs": 15.256,
+    "fat": 0.128
+  },
+  {
+    "food": "Jaca, crua",
+    "kcal": 87.92,
+    "protein": 1.402,
+    "carbs": 22.498,
+    "fat": 0.265
+  },
+  {
+    "food": "Jambo, cru",
+    "kcal": 26.912,
+    "protein": 0.885,
+    "carbs": 6.494,
+    "fat": 0.067
+  },
+  {
+    "food": "Jamelão, cru",
+    "kcal": 41.01,
+    "protein": 0.546,
+    "carbs": 10.627,
+    "fat": 0.11
+  },
+  {
+    "food": "Kiwi, cru",
+    "kcal": 51.136,
+    "protein": 1.337,
+    "carbs": 11.5,
+    "fat": 0.627
+  },
+  {
+    "food": "Laranja, baía, crua",
+    "kcal": 45.438,
+    "protein": 0.978,
+    "carbs": 11.468,
+    "fat": 0.103
+  },
+  {
+    "food": "Laranja, baía, suco",
+    "kcal": 36.649,
+    "protein": 0.652,
+    "carbs": 8.698,
+    "fat": 0
+  },
+  {
+    "food": "Laranja, da terra, crua",
+    "kcal": 51.471,
+    "protein": 1.077,
+    "carbs": 12.861,
+    "fat": 0.186
+  },
+  {
+    "food": "Laranja, da terra, suco",
+    "kcal": 40.956,
+    "protein": 0.667,
+    "carbs": 9.573,
+    "fat": 0.142
+  },
+  {
+    "food": "Laranja, lima, crua",
+    "kcal": 45.701,
+    "protein": 1.056,
+    "carbs": 11.534,
+    "fat": 0.075
+  },
+  {
+    "food": "Laranja, lima, suco",
+    "kcal": 39.336,
+    "protein": 0.715,
+    "carbs": 9.167,
+    "fat": 0.119
+  },
+  {
+    "food": "Laranja, pêra, crua",
+    "kcal": 36.774,
+    "protein": 1.043,
+    "carbs": 8.947,
+    "fat": 0.127
+  },
+  {
+    "food": "Laranja, pêra, suco",
+    "kcal": 32.71,
+    "protein": 0.739,
+    "carbs": 7.554,
+    "fat": 0.073
+  },
+  {
+    "food": "Laranja, valência, crua",
+    "kcal": 46.11,
+    "protein": 0.767,
+    "carbs": 11.723,
+    "fat": 0.159
+  },
+  {
+    "food": "Laranja, valência, suco",
+    "kcal": 36.196,
+    "protein": 0.483,
+    "carbs": 8.554,
+    "fat": 0.124
+  },
+  {
+    "food": "Limão, cravo, suco",
+    "kcal": 14.104,
+    "protein": 0.325,
+    "carbs": 5.247,
+    "fat": 0
+  },
+  {
+    "food": "Limão, galego, suco",
+    "kcal": 22.225,
+    "protein": 0.565,
+    "carbs": 7.321,
+    "fat": 0.067
+  },
+  {
+    "food": "Limão, tahiti, cru",
+    "kcal": 31.818,
+    "protein": 0.94,
+    "carbs": 11.084,
+    "fat": 0.14
+  },
+  {
+    "food": "Maçã, Argentina, com casca, crua",
+    "kcal": 62.532,
+    "protein": 0.225,
+    "carbs": 16.588,
+    "fat": 0.246
+  },
+  {
+    "food": "Maçã, Fuji, com casca, crua",
+    "kcal": 55.515,
+    "protein": 0.287,
+    "carbs": 15.153,
+    "fat": 0
+  },
+  {
+    "food": "Macaúba, crua",
+    "kcal": 404.282,
+    "protein": 2.083,
+    "carbs": 13.945,
+    "fat": 40.657
+  },
+  {
+    "food": "Mamão, doce em calda, drenado",
+    "kcal": 195.627,
+    "protein": 0.194,
+    "carbs": 54.004,
+    "fat": 0.067
+  },
+  {
+    "food": "Mamão, Formosa, cru",
+    "kcal": 45.341,
+    "protein": 0.815,
+    "carbs": 11.555,
+    "fat": 0.12
+  },
+  {
+    "food": "Mamão, Papaia, cru",
+    "kcal": 40.157,
+    "protein": 0.456,
+    "carbs": 10.44,
+    "fat": 0.124
+  },
+  {
+    "food": "Mamão verde, doce em calda, drenado",
+    "kcal": 209.376,
+    "protein": 0.317,
+    "carbs": 57.637,
+    "fat": 0.098
+  },
+  {
+    "food": "Manga, Haden, crua",
+    "kcal": 63.5,
+    "protein": 0.408,
+    "carbs": 16.663,
+    "fat": 0.256
+  },
+  {
+    "food": "Manga, Palmer, crua",
+    "kcal": 72.487,
+    "protein": 0.41,
+    "carbs": 19.352,
+    "fat": 0.172
+  },
+  {
+    "food": "Manga, polpa, congelada",
+    "kcal": 48.306,
+    "protein": 0.381,
+    "carbs": 12.518,
+    "fat": 0.234
+  },
+  {
+    "food": "Manga, Tommy Atkins, crua",
+    "kcal": 50.692,
+    "protein": 0.855,
+    "carbs": 12.772,
+    "fat": 0.22
+  },
+  {
+    "food": "Maracujá, cru",
+    "kcal": 68.44,
+    "protein": 1.989,
+    "carbs": 12.264,
+    "fat": 2.103
+  },
+  {
+    "food": "Maracujá, polpa, congelada",
+    "kcal": 38.76,
+    "protein": 0.813,
+    "carbs": 9.597,
+    "fat": 0.177
+  },
+  {
+    "food": "Maracujá, suco concentrado, envasado",
+    "kcal": 41.967,
+    "protein": 0.767,
+    "carbs": 9.636,
+    "fat": 0.193
+  },
+  {
+    "food": "Melancia, crua",
+    "kcal": 32.607,
+    "protein": 0.884,
+    "carbs": 8.139,
+    "fat": 0
+  },
+  {
+    "food": "Melão, cru",
+    "kcal": 29.369,
+    "protein": 0.678,
+    "carbs": 7.526,
+    "fat": 0
+  },
+  {
+    "food": "Mexerica, Murcote, crua",
+    "kcal": 57.593,
+    "protein": 0.883,
+    "carbs": 14.862,
+    "fat": 0.134
+  },
+  {
+    "food": "Mexerica, Rio, crua",
+    "kcal": 36.871,
+    "protein": 0.65,
+    "carbs": 9.337,
+    "fat": 0.128
+  },
+  {
+    "food": "Morango, cru",
+    "kcal": 30.148,
+    "protein": 0.895,
+    "carbs": 6.818,
+    "fat": 0.31
+  },
+  {
+    "food": "Nêspera, crua",
+    "kcal": 42.539,
+    "protein": 0.308,
+    "carbs": 11.529,
+    "fat": 0
+  },
+  {
+    "food": "Pequi, cru",
+    "kcal": 204.967,
+    "protein": 2.335,
+    "carbs": 12.973,
+    "fat": 17.971
+  },
+  {
+    "food": "Pêra, Park, crua",
+    "kcal": 60.589,
+    "protein": 0.235,
+    "carbs": 16.075,
+    "fat": 0.23
+  },
+  {
+    "food": "Pêra, Williams, crua",
+    "kcal": 53.309,
+    "protein": 0.565,
+    "carbs": 14.025,
+    "fat": 0.11
+  },
+  {
+    "food": "Pêssego, Aurora, cru",
+    "kcal": 36.328,
+    "protein": 0.825,
+    "carbs": 9.321,
+    "fat": 0
+  },
+  {
+    "food": "Pêssego, enlatado, em calda",
+    "kcal": 63.142,
+    "protein": 0.707,
+    "carbs": 16.88,
+    "fat": 0
+  },
+  {
+    "food": "Pinha, crua",
+    "kcal": 88.474,
+    "protein": 1.485,
+    "carbs": 22.448,
+    "fat": 0.319
+  },
+  {
+    "food": "Pitanga, crua",
+    "kcal": 41.416,
+    "protein": 0.929,
+    "carbs": 10.244,
+    "fat": 0.169
+  },
+  {
+    "food": "Pitanga, polpa, congelada",
+    "kcal": 19.105,
+    "protein": 0.285,
+    "carbs": 4.759,
+    "fat": 0.121
+  },
+  {
+    "food": "Romã, crua",
+    "kcal": 55.739,
+    "protein": 0.404,
+    "carbs": 15.106,
+    "fat": 0
+  },
+  {
+    "food": "Tamarindo, cru",
+    "kcal": 275.696,
+    "protein": 3.206,
+    "carbs": 72.532,
+    "fat": 0.455
+  },
+  {
+    "food": "Tangerina, Poncã, crua",
+    "kcal": 37.831,
+    "protein": 0.848,
+    "carbs": 9.61,
+    "fat": 0.073
+  },
+  {
+    "food": "Tangerina, Poncã, suco",
+    "kcal": 36.109,
+    "protein": 0.522,
+    "carbs": 8.8,
+    "fat": 0
+  },
+  {
+    "food": "Tucumã, cru",
+    "kcal": 262.015,
+    "protein": 2.094,
+    "carbs": 26.475,
+    "fat": 19.077
+  },
+  {
+    "food": "Umbu, cru",
+    "kcal": 37.017,
+    "protein": 0.842,
+    "carbs": 9.395,
+    "fat": 0
+  },
+  {
+    "food": "Umbu, polpa, congelada",
+    "kcal": 33.943,
+    "protein": 0.512,
+    "carbs": 8.787,
+    "fat": 0.07
+  },
+  {
+    "food": "Uva, Itália, crua",
+    "kcal": 52.873,
+    "protein": 0.746,
+    "carbs": 13.573,
+    "fat": 0.203
+  },
+  {
+    "food": "Uva, Rubi, crua",
+    "kcal": 49.061,
+    "protein": 0.608,
+    "carbs": 12.695,
+    "fat": 0.157
+  },
+  {
+    "food": "Uva, suco concentrado, envasado",
+    "kcal": 57.655,
+    "protein": 0,
+    "carbs": 14.708,
+    "fat": 0
+  },
+  {
+    "food": "Manteiga, com sal",
+    "kcal": 725.969,
+    "protein": 0.415,
+    "carbs": 0.063,
+    "fat": 82.361
+  },
+  {
+    "food": "Manteiga, sem sal",
+    "kcal": 757.54,
+    "protein": 0.396,
+    "carbs": 0,
+    "fat": 86.039
+  },
+  {
+    "food": "Margarina, com óleo hidrogenado, com sal (65% de lipídeos)",
+    "kcal": 596.12,
+    "protein": 0,
+    "carbs": 0,
+    "fat": 67.434
+  },
+  {
+    "food": "Margarina, com óleo hidrogenado, sem sal (80% de lipídeos)",
+    "kcal": 722.526,
+    "protein": 0,
+    "carbs": 0,
+    "fat": 81.734
+  },
+  {
+    "food": "Margarina, com óleo interesterificado, com sal (65%de lipídeos)",
+    "kcal": 594.452,
+    "protein": 0,
+    "carbs": 0,
+    "fat": 67.246
+  },
+  {
+    "food": "Margarina, com óleo interesterificado, sem sal (65% de lipídeos)",
+    "kcal": 593.137,
+    "protein": 0,
+    "carbs": 0,
+    "fat": 67.097
+  },
+  {
+    "food": "Abadejo, filé, congelado, assado",
+    "kcal": 111.616,
+    "protein": 23.525,
+    "carbs": 0,
+    "fat": 1.238
+  },
+  {
+    "food": "Abadejo, filé, congelado,cozido",
+    "kcal": 91.104,
+    "protein": 19.346,
+    "carbs": 0,
+    "fat": 0.942
+  },
+  {
+    "food": "Abadejo, filé, congelado, cru",
+    "kcal": 59.113,
+    "protein": 13.083,
+    "carbs": 0,
+    "fat": 0.36
+  },
+  {
+    "food": "Abadejo, filé, congelado, grelhado",
+    "kcal": 129.644,
+    "protein": 27.61,
+    "carbs": 0,
+    "fat": 1.302
+  },
+  {
+    "food": "Atum, conserva em óleo",
+    "kcal": 165.911,
+    "protein": 26.188,
+    "carbs": 0,
+    "fat": 5.997
+  },
+  {
+    "food": "Atum, fresco, cru",
+    "kcal": 117.501,
+    "protein": 25.68,
+    "carbs": 0,
+    "fat": 0.87
+  },
+  {
+    "food": "Bacalhau, salgado, cru",
+    "kcal": 135.893,
+    "protein": 29.037,
+    "carbs": 0,
+    "fat": 1.32
+  },
+  {
+    "food": "Bacalhau, salgado, refogado",
+    "kcal": 139.661,
+    "protein": 23.979,
+    "carbs": 1.224,
+    "fat": 3.607
+  },
+  {
+    "food": "Cação, posta, com farinha de trigo, frita",
+    "kcal": 208.333,
+    "protein": 24.952,
+    "carbs": 3.101,
+    "fat": 9.954
+  },
+  {
+    "food": "Cação, posta, cozida",
+    "kcal": 116.014,
+    "protein": 25.59,
+    "carbs": 0,
+    "fat": 0.748
+  },
+  {
+    "food": "Cação, posta, crua",
+    "kcal": 83.333,
+    "protein": 17.854,
+    "carbs": 0,
+    "fat": 0.787
+  },
+  {
+    "food": "Camarão, Rio Grande, grande, cozido",
+    "kcal": 90.014,
+    "protein": 18.967,
+    "carbs": 0,
+    "fat": 1.001
+  },
+  {
+    "food": "Camarão, Rio Grande, grande, cru",
+    "kcal": 47.183,
+    "protein": 9.992,
+    "carbs": 0,
+    "fat": 0.501
+  },
+  {
+    "food": "Camarão, Sete Barbas, sem cabeça, com casca, frito",
+    "kcal": 231.246,
+    "protein": 18.387,
+    "carbs": 2.88,
+    "fat": 15.62
+  },
+  {
+    "food": "Caranguejo, cozido",
+    "kcal": 82.722,
+    "protein": 18.479,
+    "carbs": 0,
+    "fat": 0.423
+  },
+  {
+    "food": "Corimba, cru",
+    "kcal": 128.155,
+    "protein": 17.367,
+    "carbs": 0,
+    "fat": 5.987
+  },
+  {
+    "food": "Corimbatá, assado",
+    "kcal": 261.452,
+    "protein": 19.898,
+    "carbs": 0,
+    "fat": 19.566
+  },
+  {
+    "food": "Corimbatá, cozido",
+    "kcal": 238.696,
+    "protein": 20.131,
+    "carbs": 0,
+    "fat": 16.933
+  },
+  {
+    "food": "Corvina de água doce, crua",
+    "kcal": 101.009,
+    "protein": 18.917,
+    "carbs": 0,
+    "fat": 2.243
+  },
+  {
+    "food": "Corvina do mar, crua",
+    "kcal": 94,
+    "protein": 18.57,
+    "carbs": 0,
+    "fat": 1.583
+  },
+  {
+    "food": "Corvina grande, assada",
+    "kcal": 146.528,
+    "protein": 26.767,
+    "carbs": 0,
+    "fat": 3.574
+  },
+  {
+    "food": "Corvina grande, cozida",
+    "kcal": 100.078,
+    "protein": 23.438,
+    "carbs": 0,
+    "fat": 2.563
+  },
+  {
+    "food": "Dourada de água doce, fresca",
+    "kcal": 131.208,
+    "protein": 18.81,
+    "carbs": 0,
+    "fat": 5.642
+  },
+  {
+    "food": "Lambari, congelado, cru",
+    "kcal": 130.84,
+    "protein": 16.813,
+    "carbs": 0,
+    "fat": 6.547
+  },
+  {
+    "food": "Lambari, congelado, frito",
+    "kcal": 326.868,
+    "protein": 28.425,
+    "carbs": 0,
+    "fat": 22.782
+  },
+  {
+    "food": "Lambari, fresco,cru",
+    "kcal": 151.598,
+    "protein": 15.652,
+    "carbs": 0,
+    "fat": 9.397
+  },
+  {
+    "food": "Manjuba, com farinha de trigo, frita",
+    "kcal": 343.55,
+    "protein": 23.45,
+    "carbs": 10.24,
+    "fat": 22.593
+  },
+  {
+    "food": "Manjuba, frita",
+    "kcal": 349.325,
+    "protein": 30.14,
+    "carbs": 0,
+    "fat": 24.46
+  },
+  {
+    "food": "Merluza, filé, assado",
+    "kcal": 121.91,
+    "protein": 26.604,
+    "carbs": 0,
+    "fat": 0.921
+  },
+  {
+    "food": "Merluza, filé, cru",
+    "kcal": 89.131,
+    "protein": 16.607,
+    "carbs": 0,
+    "fat": 2.02
+  },
+  {
+    "food": "Merluza, filé, frito",
+    "kcal": 191.627,
+    "protein": 26.929,
+    "carbs": 0,
+    "fat": 8.497
+  },
+  {
+    "food": "Pescada, branca, crua",
+    "kcal": 110.876,
+    "protein": 16.263,
+    "carbs": 0,
+    "fat": 4.593
+  },
+  {
+    "food": "Pescada, branca, frita",
+    "kcal": 223.04,
+    "protein": 27.356,
+    "carbs": 0,
+    "fat": 11.777
+  },
+  {
+    "food": "Pescada, filé, com farinha de trigo, frito",
+    "kcal": 283.425,
+    "protein": 21.435,
+    "carbs": 5.033,
+    "fat": 19.115
+  },
+  {
+    "food": "Pescada, filé, cru",
+    "kcal": 107.206,
+    "protein": 16.65,
+    "carbs": 0,
+    "fat": 4.003
+  },
+  {
+    "food": "Pescada, filé, frito",
+    "kcal": 154.27,
+    "protein": 28.587,
+    "carbs": 0,
+    "fat": 3.57
+  },
+  {
+    "food": "Pescada, filé, molho escabeche",
+    "kcal": 141.958,
+    "protein": 11.75,
+    "carbs": 5.015,
+    "fat": 8.024
+  },
+  {
+    "food": "Pescadinha, crua",
+    "kcal": 76.409,
+    "protein": 15.479,
+    "carbs": 0,
+    "fat": 1.143
+  },
+  {
+    "food": "Pintado, assado",
+    "kcal": 191.559,
+    "protein": 36.45,
+    "carbs": 0,
+    "fat": 3.982
+  },
+  {
+    "food": "Pintado, cru",
+    "kcal": 91.083,
+    "protein": 18.557,
+    "carbs": 0,
+    "fat": 1.313
+  },
+  {
+    "food": "Pintado, grelhado",
+    "kcal": 152.19,
+    "protein": 30.796,
+    "carbs": 0,
+    "fat": 2.294
+  },
+  {
+    "food": "Porquinho, cru",
+    "kcal": 93.025,
+    "protein": 20.49,
+    "carbs": 0,
+    "fat": 0.613
+  },
+  {
+    "food": "Salmão, filé, com pele, fresco,  grelhado",
+    "kcal": 228.732,
+    "protein": 23.919,
+    "carbs": 0,
+    "fat": 14.035
+  },
+  {
+    "food": "Salmão, sem pele, fresco, cru",
+    "kcal": 169.782,
+    "protein": 19.252,
+    "carbs": 0,
+    "fat": 9.709
+  },
+  {
+    "food": "Salmão, sem pele, fresco, grelhado",
+    "kcal": 242.707,
+    "protein": 26.142,
+    "carbs": 0,
+    "fat": 14.532
+  },
+  {
+    "food": "Sardinha, assada",
+    "kcal": 164.351,
+    "protein": 32.179,
+    "carbs": 0,
+    "fat": 2.987
+  },
+  {
+    "food": "Sardinha, conserva em óleo",
+    "kcal": 284.981,
+    "protein": 15.94,
+    "carbs": 0,
+    "fat": 24.049
+  },
+  {
+    "food": "Sardinha, frita",
+    "kcal": 257.041,
+    "protein": 33.383,
+    "carbs": 0,
+    "fat": 12.693
+  },
+  {
+    "food": "Sardinha, inteira, crua",
+    "kcal": 113.9,
+    "protein": 21.077,
+    "carbs": 0,
+    "fat": 2.65
+  },
+  {
+    "food": "Tucunaré, filé, congelado, cru",
+    "kcal": 87.686,
+    "protein": 17.958,
+    "carbs": 0,
+    "fat": 1.22
+  },
+  {
+    "food": "Apresuntado",
+    "kcal": 128.857,
+    "protein": 13.45,
+    "carbs": 2.862,
+    "fat": 6.691
+  },
+  {
+    "food": "Caldo de carne, tablete",
+    "kcal": 240.623,
+    "protein": 7.82,
+    "carbs": 15.053,
+    "fat": 16.57
+  },
+  {
+    "food": "Caldo de galinha, tablete",
+    "kcal": 251.446,
+    "protein": 6.279,
+    "carbs": 10.646,
+    "fat": 20.416
+  },
+  {
+    "food": "Carne, bovina, acém, moído, cozido",
+    "kcal": 212.42,
+    "protein": 26.687,
+    "carbs": 0,
+    "fat": 10.917
+  },
+  {
+    "food": "Carne, bovina, acém, moído, cru",
+    "kcal": 136.562,
+    "protein": 19.42,
+    "carbs": 0,
+    "fat": 5.947
+  },
+  {
+    "food": "Carne, bovina, acém, sem gordura, cozido",
+    "kcal": 214.611,
+    "protein": 27.27,
+    "carbs": 0,
+    "fat": 10.883
+  },
+  {
+    "food": "Carne, bovina, acém, sem gordura, cru",
+    "kcal": 144.029,
+    "protein": 20.817,
+    "carbs": 0,
+    "fat": 6.113
+  },
+  {
+    "food": "Carne, bovina, almôndegas, cruas",
+    "kcal": 189.257,
+    "protein": 12.313,
+    "carbs": 9.794,
+    "fat": 11.203
+  },
+  {
+    "food": "Carne, bovina, almôndegas, fritas",
+    "kcal": 271.813,
+    "protein": 18.156,
+    "carbs": 14.287,
+    "fat": 15.782
+  },
+  {
+    "food": "Carne, bovina, bucho, cozido",
+    "kcal": 133.023,
+    "protein": 21.64,
+    "carbs": 0,
+    "fat": 4.503
+  },
+  {
+    "food": "Carne, bovina, bucho, cru",
+    "kcal": 137.303,
+    "protein": 20.53,
+    "carbs": 0,
+    "fat": 5.503
+  },
+  {
+    "food": "Carne, bovina, capa de contra-filé, com gordura, crua",
+    "kcal": 216.909,
+    "protein": 19.197,
+    "carbs": 0,
+    "fat": 14.96
+  },
+  {
+    "food": "Carne, bovina, capa de contra-filé, com gordura, grelhada",
+    "kcal": 311.703,
+    "protein": 30.687,
+    "carbs": 0,
+    "fat": 20.03
+  },
+  {
+    "food": "Carne, bovina, capa de contra-filé, sem gordura, crua",
+    "kcal": 131.062,
+    "protein": 21.54,
+    "carbs": 0,
+    "fat": 4.333
+  },
+  {
+    "food": "Carne, bovina, capa de contra-filé, sem gordura, grelhada",
+    "kcal": 239.444,
+    "protein": 35.063,
+    "carbs": 0,
+    "fat": 9.95
+  },
+  {
+    "food": "Carne, bovina, charque, cozido",
+    "kcal": 262.78,
+    "protein": 36.365,
+    "carbs": 0,
+    "fat": 11.918
+  },
+  {
+    "food": "Carne, bovina, charque, cru",
+    "kcal": 248.861,
+    "protein": 22.715,
+    "carbs": 0,
+    "fat": 16.837
+  },
+  {
+    "food": "Carne, bovina, contra-filé, à milanesa",
+    "kcal": 351.593,
+    "protein": 20.613,
+    "carbs": 12.175,
+    "fat": 23.998
+  },
+  {
+    "food": "Carne, bovina, contra-filé de costela, cru",
+    "kcal": 202.437,
+    "protein": 19.8,
+    "carbs": 0,
+    "fat": 13.07
+  },
+  {
+    "food": "Carne, bovina, contra-filé de costela, grelhado",
+    "kcal": 274.914,
+    "protein": 29.88,
+    "carbs": 0,
+    "fat": 16.333
+  },
+  {
+    "food": "Carne, bovina, contra-filé, com gordura, cru",
+    "kcal": 205.857,
+    "protein": 21.15,
+    "carbs": 0,
+    "fat": 12.81
+  },
+  {
+    "food": "Carne, bovina, contra-filé, com gordura, grelhado",
+    "kcal": 278.054,
+    "protein": 32.397,
+    "carbs": 0,
+    "fat": 15.49
+  },
+  {
+    "food": "Carne, bovina, contra-filé, sem gordura, cru",
+    "kcal": 156.616,
+    "protein": 23.997,
+    "carbs": 0,
+    "fat": 6.003
+  },
+  {
+    "food": "Carne, bovina, contra-filé, sem gordura, grelhado",
+    "kcal": 193.692,
+    "protein": 35.883,
+    "carbs": 0,
+    "fat": 4.487
+  },
+  {
+    "food": "Carne, bovina, costela, assada",
+    "kcal": 373.039,
+    "protein": 28.807,
+    "carbs": 0,
+    "fat": 27.72
+  },
+  {
+    "food": "Carne, bovina, costela, crua",
+    "kcal": 357.722,
+    "protein": 16.707,
+    "carbs": 0,
+    "fat": 31.75
+  },
+  {
+    "food": "Carne, bovina, coxão duro, sem gordura, cozido",
+    "kcal": 216.616,
+    "protein": 31.88,
+    "carbs": 0,
+    "fat": 8.923
+  },
+  {
+    "food": "Carne, bovina, coxão duro, sem gordura, cru",
+    "kcal": 147.966,
+    "protein": 21.513,
+    "carbs": 0,
+    "fat": 6.22
+  },
+  {
+    "food": "Carne, bovina, coxão mole, sem gordura, cozido",
+    "kcal": 218.675,
+    "protein": 32.383,
+    "carbs": 0,
+    "fat": 8.913
+  },
+  {
+    "food": "Carne, bovina, coxão mole, sem gordura, cru",
+    "kcal": 169.066,
+    "protein": 21.23,
+    "carbs": 0,
+    "fat": 8.693
+  },
+  {
+    "food": "Carne, bovina, cupim, assado",
+    "kcal": 330.1,
+    "protein": 28.631,
+    "carbs": 0,
+    "fat": 23.043
+  },
+  {
+    "food": "Carne, bovina, cupim, cru",
+    "kcal": 221.398,
+    "protein": 19.537,
+    "carbs": 0,
+    "fat": 15.297
+  },
+  {
+    "food": "Carne, bovina, fígado, cru",
+    "kcal": 141.046,
+    "protein": 20.713,
+    "carbs": 1.107,
+    "fat": 5.357
+  },
+  {
+    "food": "Carne, bovina, fígado, grelhado",
+    "kcal": 225.026,
+    "protein": 29.86,
+    "carbs": 4.2,
+    "fat": 9.01
+  },
+  {
+    "food": "Carne, bovina, filé mingnon, sem gordura, cru",
+    "kcal": 142.864,
+    "protein": 21.6,
+    "carbs": 0,
+    "fat": 5.613
+  },
+  {
+    "food": "Carne, bovina, filé mingnon, sem gordura, grelhado",
+    "kcal": 219.703,
+    "protein": 32.8,
+    "carbs": 0,
+    "fat": 8.83
+  },
+  {
+    "food": "Carne, bovina, flanco, sem gordura, cozido",
+    "kcal": 195.575,
+    "protein": 29.377,
+    "carbs": 0,
+    "fat": 7.77
+  },
+  {
+    "food": "Carne, bovina, flanco, sem gordura, cru",
+    "kcal": 141.46,
+    "protein": 19.997,
+    "carbs": 0,
+    "fat": 6.217
+  },
+  {
+    "food": "Carne, bovina, fraldinha, com gordura, cozida",
+    "kcal": 338.446,
+    "protein": 24.24,
+    "carbs": 0,
+    "fat": 26.047
+  },
+  {
+    "food": "Carne, bovina, fraldinha, com gordura, crua",
+    "kcal": 220.724,
+    "protein": 17.583,
+    "carbs": 0,
+    "fat": 16.147
+  },
+  {
+    "food": "Carne, bovina, lagarto, cozido",
+    "kcal": 222.469,
+    "protein": 32.863,
+    "carbs": 0,
+    "fat": 9.107
+  },
+  {
+    "food": "Carne, bovina, lagarto, cru",
+    "kcal": 134.865,
+    "protein": 20.543,
+    "carbs": 0,
+    "fat": 5.227
+  },
+  {
+    "food": "Carne, bovina, língua, cozida",
+    "kcal": 314.902,
+    "protein": 21.367,
+    "carbs": 0,
+    "fat": 24.797
+  },
+  {
+    "food": "Carne, bovina, língua, crua",
+    "kcal": 215.25,
+    "protein": 17.09,
+    "carbs": 0,
+    "fat": 15.773
+  },
+  {
+    "food": "Carne, bovina, maminha, crua",
+    "kcal": 152.766,
+    "protein": 20.933,
+    "carbs": 0,
+    "fat": 7.027
+  },
+  {
+    "food": "Carne, bovina, maminha, grelhada",
+    "kcal": 153.09,
+    "protein": 30.735,
+    "carbs": 0,
+    "fat": 2.422
+  },
+  {
+    "food": "Carne, bovina, miolo de alcatra, sem gordura, cru",
+    "kcal": 162.871,
+    "protein": 21.61,
+    "carbs": 0,
+    "fat": 7.827
+  },
+  {
+    "food": "Carne, bovina, miolo de alcatra, sem gordura, grelhado",
+    "kcal": 241.364,
+    "protein": 31.93,
+    "carbs": 0,
+    "fat": 11.643
+  },
+  {
+    "food": "Carne, bovina, músculo, sem gordura, cozido",
+    "kcal": 193.8,
+    "protein": 31.233,
+    "carbs": 0,
+    "fat": 6.7
+  },
+  {
+    "food": "Carne, bovina, músculo, sem gordura, cru",
+    "kcal": 141.581,
+    "protein": 21.56,
+    "carbs": 0,
+    "fat": 5.49
+  },
+  {
+    "food": "Carne, bovina, paleta, com gordura, crua",
+    "kcal": 158.71,
+    "protein": 21.41,
+    "carbs": 0,
+    "fat": 7.46
+  },
+  {
+    "food": "Carne, bovina, paleta, sem gordura, cozida",
+    "kcal": 193.652,
+    "protein": 29.72,
+    "carbs": 0,
+    "fat": 7.4
+  },
+  {
+    "food": "Carne, bovina, paleta, sem gordura, crua",
+    "kcal": 140.941,
+    "protein": 21.03,
+    "carbs": 0,
+    "fat": 5.67
+  },
+  {
+    "food": "Carne, bovina, patinho, sem gordura, cru",
+    "kcal": 133.469,
+    "protein": 21.723,
+    "carbs": 0,
+    "fat": 4.513
+  },
+  {
+    "food": "Carne, bovina, patinho, sem gordura, grelhado",
+    "kcal": 219.259,
+    "protein": 35.9,
+    "carbs": 0,
+    "fat": 7.313
+  },
+  {
+    "food": "Carne, bovina, peito, sem gordura, cozido",
+    "kcal": 338.473,
+    "protein": 22.247,
+    "carbs": 0,
+    "fat": 26.993
+  },
+  {
+    "food": "Carne, bovina, peito, sem gordura, cru",
+    "kcal": 259.276,
+    "protein": 17.557,
+    "carbs": 0,
+    "fat": 20.433
+  },
+  {
+    "food": "Carne, bovina, picanha, com gordura, crua",
+    "kcal": 212.879,
+    "protein": 18.823,
+    "carbs": 0,
+    "fat": 14.69
+  },
+  {
+    "food": "Carne, bovina, picanha, com gordura, grelhada",
+    "kcal": 288.767,
+    "protein": 26.421,
+    "carbs": 0,
+    "fat": 19.507
+  },
+  {
+    "food": "Carne, bovina, picanha, sem gordura, crua",
+    "kcal": 133.522,
+    "protein": 21.25,
+    "carbs": 0,
+    "fat": 4.743
+  },
+  {
+    "food": "Carne, bovina, picanha, sem gordura, grelhada",
+    "kcal": 238.468,
+    "protein": 31.907,
+    "carbs": 0,
+    "fat": 11.333
+  },
+  {
+    "food": "Carne, bovina, seca, cozida",
+    "kcal": 312.799,
+    "protein": 26.931,
+    "carbs": 0,
+    "fat": 21.929
+  },
+  {
+    "food": "Carne, bovina, seca, crua",
+    "kcal": 312.748,
+    "protein": 19.658,
+    "carbs": 0,
+    "fat": 25.367
+  },
+  {
+    "food": "Coxinha de frango, frita",
+    "kcal": 283.048,
+    "protein": 9.61,
+    "carbs": 34.521,
+    "fat": 11.836
+  },
+  {
+    "food": "Croquete, de carne, cru",
+    "kcal": 245.772,
+    "protein": 12.044,
+    "carbs": 13.95,
+    "fat": 15.561
+  },
+  {
+    "food": "Croquete, de carne, frito",
+    "kcal": 346.742,
+    "protein": 16.863,
+    "carbs": 18.146,
+    "fat": 22.673
+  },
+  {
+    "food": "Empada de frango, pré-cozida, assada",
+    "kcal": 358.192,
+    "protein": 6.944,
+    "carbs": 47.493,
+    "fat": 15.605
+  },
+  {
+    "food": "Empada, de frango, pré-cozida",
+    "kcal": 377.48,
+    "protein": 7.344,
+    "carbs": 35.529,
+    "fat": 22.888
+  },
+  {
+    "food": "Frango, asa, com pele, crua",
+    "kcal": 213.188,
+    "protein": 18.1,
+    "carbs": 0,
+    "fat": 15.067
+  },
+  {
+    "food": "Frango, caipira, inteiro, com pele, cozido",
+    "kcal": 242.889,
+    "protein": 23.883,
+    "carbs": 0,
+    "fat": 15.616
+  },
+  {
+    "food": "Frango, caipira, inteiro, sem pele, cozido",
+    "kcal": 195.76,
+    "protein": 29.575,
+    "carbs": 0,
+    "fat": 7.702
+  },
+  {
+    "food": "Frango, coração, cru",
+    "kcal": 221.503,
+    "protein": 12.583,
+    "carbs": 0,
+    "fat": 18.6
+  },
+  {
+    "food": "Frango, coração, grelhado",
+    "kcal": 207.274,
+    "protein": 22.44,
+    "carbs": 0.607,
+    "fat": 12.096
+  },
+  {
+    "food": "Frango, coxa, com pele, assada",
+    "kcal": 215.119,
+    "protein": 28.492,
+    "carbs": 0.058,
+    "fat": 10.361
+  },
+  {
+    "food": "Frango, coxa, com pele, crua",
+    "kcal": 161.475,
+    "protein": 17.093,
+    "carbs": 0,
+    "fat": 9.81
+  },
+  {
+    "food": "Frango, coxa, sem pele, cozida",
+    "kcal": 167.428,
+    "protein": 26.858,
+    "carbs": 0,
+    "fat": 5.847
+  },
+  {
+    "food": "Frango, coxa, sem pele, crua",
+    "kcal": 119.947,
+    "protein": 17.813,
+    "carbs": 0.02,
+    "fat": 4.857
+  },
+  {
+    "food": "Frango, fígado, cru",
+    "kcal": 106.485,
+    "protein": 17.587,
+    "carbs": 0,
+    "fat": 3.49
+  },
+  {
+    "food": "Frango, filé, à milanesa",
+    "kcal": 220.873,
+    "protein": 28.46,
+    "carbs": 7.513,
+    "fat": 7.791
+  },
+  {
+    "food": "Frango, inteiro, com pele, cru",
+    "kcal": 226.319,
+    "protein": 16.443,
+    "carbs": 0,
+    "fat": 17.307
+  },
+  {
+    "food": "Frango, inteiro, sem pele, assado",
+    "kcal": 187.338,
+    "protein": 28.025,
+    "carbs": 0,
+    "fat": 7.502
+  },
+  {
+    "food": "Frango, inteiro, sem pele, cozido",
+    "kcal": 170.39,
+    "protein": 24.985,
+    "carbs": 0,
+    "fat": 7.062
+  },
+  {
+    "food": "Frango, inteiro, sem pele, cru",
+    "kcal": 129.096,
+    "protein": 20.587,
+    "carbs": 0,
+    "fat": 4.567
+  },
+  {
+    "food": "Frango, peito, com pele, assado",
+    "kcal": 211.683,
+    "protein": 33.417,
+    "carbs": 0,
+    "fat": 7.649
+  },
+  {
+    "food": "Frango, peito, com pele, cru",
+    "kcal": 149.465,
+    "protein": 20.78,
+    "carbs": 0,
+    "fat": 6.733
+  },
+  {
+    "food": "Frango, peito, sem pele, cozido",
+    "kcal": 162.875,
+    "protein": 31.469,
+    "carbs": 0,
+    "fat": 3.16
+  },
+  {
+    "food": "Frango, peito, sem pele, cru",
+    "kcal": 119.159,
+    "protein": 21.527,
+    "carbs": 0,
+    "fat": 3.02
+  },
+  {
+    "food": "Frango, peito, sem pele, grelhado",
+    "kcal": 159.185,
+    "protein": 32.033,
+    "carbs": 0,
+    "fat": 2.484
+  },
+  {
+    "food": "Frango, sobrecoxa, com pele, assada",
+    "kcal": 259.605,
+    "protein": 28.702,
+    "carbs": 0,
+    "fat": 15.194
+  },
+  {
+    "food": "Frango, sobrecoxa, com pele, crua",
+    "kcal": 254.532,
+    "protein": 15.46,
+    "carbs": 0,
+    "fat": 20.9
+  },
+  {
+    "food": "Frango, sobrecoxa, sem pele, assada",
+    "kcal": 232.883,
+    "protein": 29.175,
+    "carbs": 0,
+    "fat": 12.007
+  },
+  {
+    "food": "Frango, sobrecoxa, sem pele, crua",
+    "kcal": 161.796,
+    "protein": 17.57,
+    "carbs": 0,
+    "fat": 9.62
+  },
+  {
+    "food": "Hambúrguer, bovino, cru",
+    "kcal": 214.836,
+    "protein": 13.156,
+    "carbs": 4.154,
+    "fat": 16.177
+  },
+  {
+    "food": "Hambúrguer, bovino, frito",
+    "kcal": 258.283,
+    "protein": 19.973,
+    "carbs": 6.32,
+    "fat": 17.012
+  },
+  {
+    "food": "Hambúrguer, bovino, grelhado",
+    "kcal": 209.832,
+    "protein": 13.156,
+    "carbs": 11.333,
+    "fat": 12.43
+  },
+  {
+    "food": "Lingüiça, frango, crua",
+    "kcal": 218.109,
+    "protein": 14.24,
+    "carbs": 0,
+    "fat": 17.44
+  },
+  {
+    "food": "Lingüiça, frango, frita",
+    "kcal": 245.461,
+    "protein": 18.317,
+    "carbs": 0,
+    "fat": 18.542
+  },
+  {
+    "food": "Lingüiça, frango, grelhada",
+    "kcal": 243.659,
+    "protein": 18.19,
+    "carbs": 0,
+    "fat": 18.402
+  },
+  {
+    "food": "Lingüiça, porco, crua",
+    "kcal": 227.203,
+    "protein": 16.065,
+    "carbs": 0,
+    "fat": 17.584
+  },
+  {
+    "food": "Lingüiça, porco, frita",
+    "kcal": 279.544,
+    "protein": 20.452,
+    "carbs": 0,
+    "fat": 21.31
+  },
+  {
+    "food": "Lingüiça, porco, grelhada",
+    "kcal": 296.49,
+    "protein": 23.169,
+    "carbs": 0,
+    "fat": 21.902
+  },
+  {
+    "food": "Mortadela",
+    "kcal": 268.82,
+    "protein": 11.952,
+    "carbs": 5.816,
+    "fat": 21.649
+  },
+  {
+    "food": "Peru, congelado, assado",
+    "kcal": 163.071,
+    "protein": 26.202,
+    "carbs": 0,
+    "fat": 5.675
+  },
+  {
+    "food": "Peru, congelado, cru",
+    "kcal": 93.722,
+    "protein": 18.083,
+    "carbs": 0,
+    "fat": 1.83
+  },
+  {
+    "food": "Porco, bisteca, crua",
+    "kcal": 164.115,
+    "protein": 21.5,
+    "carbs": 0,
+    "fat": 8.017
+  },
+  {
+    "food": "Porco, bisteca, frita",
+    "kcal": 311.169,
+    "protein": 33.748,
+    "carbs": 0,
+    "fat": 18.522
+  },
+  {
+    "food": "Porco, bisteca, grelhada",
+    "kcal": 280.084,
+    "protein": 28.89,
+    "carbs": 0,
+    "fat": 17.375
+  },
+  {
+    "food": "Porco, costela, assada",
+    "kcal": 402.168,
+    "protein": 30.223,
+    "carbs": 0,
+    "fat": 30.279
+  },
+  {
+    "food": "Porco, costela, crua",
+    "kcal": 255.606,
+    "protein": 18,
+    "carbs": 0,
+    "fat": 19.817
+  },
+  {
+    "food": "Porco, lombo, assado",
+    "kcal": 210.235,
+    "protein": 35.725,
+    "carbs": 0,
+    "fat": 6.396
+  },
+  {
+    "food": "Porco, lombo, cru",
+    "kcal": 175.625,
+    "protein": 22.604,
+    "carbs": 0,
+    "fat": 8.77
+  },
+  {
+    "food": "Porco, orelha, salgada, crua",
+    "kcal": 258.492,
+    "protein": 18.521,
+    "carbs": 0,
+    "fat": 19.89
+  },
+  {
+    "food": "Porco, pernil, assado",
+    "kcal": 262.26,
+    "protein": 32.133,
+    "carbs": 0,
+    "fat": 13.864
+  },
+  {
+    "food": "Porco, pernil, cru",
+    "kcal": 186.056,
+    "protein": 20.125,
+    "carbs": 0,
+    "fat": 11.1
+  },
+  {
+    "food": "Porco, rabo, salgado, cru",
+    "kcal": 377.415,
+    "protein": 15.581,
+    "carbs": 0,
+    "fat": 34.466
+  },
+  {
+    "food": "Presunto, com capa de gordura",
+    "kcal": 127.849,
+    "protein": 14.371,
+    "carbs": 1.397,
+    "fat": 6.771
+  },
+  {
+    "food": "Presunto, sem capa de gordura",
+    "kcal": 93.743,
+    "protein": 14.292,
+    "carbs": 2.146,
+    "fat": 2.707
+  },
+  {
+    "food": "Quibe, assado",
+    "kcal": 136.229,
+    "protein": 14.594,
+    "carbs": 12.861,
+    "fat": 2.676
+  },
+  {
+    "food": "Quibe, cru",
+    "kcal": 109.491,
+    "protein": 12.354,
+    "carbs": 10.774,
+    "fat": 1.668
+  },
+  {
+    "food": "Quibe, frito",
+    "kcal": 253.831,
+    "protein": 14.89,
+    "carbs": 12.337,
+    "fat": 15.799
+  },
+  {
+    "food": "Salame",
+    "kcal": 397.843,
+    "protein": 25.81,
+    "carbs": 2.906,
+    "fat": 30.641
+  },
+  {
+    "food": "Toucinho, cru",
+    "kcal": 592.531,
+    "protein": 11.479,
+    "carbs": 0,
+    "fat": 60.257
+  },
+  {
+    "food": "Toucinho, frito",
+    "kcal": 696.564,
+    "protein": 27.283,
+    "carbs": 0,
+    "fat": 64.309
+  },
+  {
+    "food": "Bebida láctea, pêssego",
+    "kcal": 55.165,
+    "protein": 2.133,
+    "carbs": 7.57,
+    "fat": 1.907
+  },
+  {
+    "food": "Creme de Leite",
+    "kcal": 221.484,
+    "protein": 1.508,
+    "carbs": 4.51,
+    "fat": 22.479
+  },
+  {
+    "food": "Iogurte, natural",
+    "kcal": 51.49,
+    "protein": 4.063,
+    "carbs": 1.917,
+    "fat": 3.04
+  },
+  {
+    "food": "Iogurte, natural, desnatado",
+    "kcal": 41.493,
+    "protein": 3.834,
+    "carbs": 5.774,
+    "fat": 0.316
+  },
+  {
+    "food": "Iogurte, sabor morango",
+    "kcal": 69.566,
+    "protein": 2.71,
+    "carbs": 9.693,
+    "fat": 2.33
+  },
+  {
+    "food": "Iogurte, sabor pêssego",
+    "kcal": 67.849,
+    "protein": 2.53,
+    "carbs": 9.433,
+    "fat": 2.337
+  },
+  {
+    "food": "Leite, condensado",
+    "kcal": 312.573,
+    "protein": 7.67,
+    "carbs": 56.997,
+    "fat": 6.74
+  },
+  {
+    "food": "Leite, de cabra",
+    "kcal": 66.416,
+    "protein": 3.071,
+    "carbs": 5.246,
+    "fat": 3.754
+  },
+  {
+    "food": "Leite, de vaca, achocolatado",
+    "kcal": 82.821,
+    "protein": 2.099,
+    "carbs": 14.158,
+    "fat": 2.169
+  },
+  {
+    "food": "Leite, de vaca, desnatado, pó",
+    "kcal": 361.608,
+    "protein": 34.69,
+    "carbs": 53.043,
+    "fat": 0.933
+  },
+  {
+    "food": "Leite, de vaca, integral, pó",
+    "kcal": 496.65,
+    "protein": 25.42,
+    "carbs": 39.18,
+    "fat": 26.903
+  },
+  {
+    "food": "Leite, fermentado",
+    "kcal": 69.621,
+    "protein": 1.895,
+    "carbs": 15.674,
+    "fat": 0.099
+  },
+  {
+    "food": "Queijo, minas, frescal",
+    "kcal": 264.273,
+    "protein": 17.411,
+    "carbs": 3.24,
+    "fat": 20.181
+  },
+  {
+    "food": "Queijo, minas, meia cura",
+    "kcal": 320.722,
+    "protein": 21.211,
+    "carbs": 3.573,
+    "fat": 24.61
+  },
+  {
+    "food": "Queijo, mozarela",
+    "kcal": 329.871,
+    "protein": 22.649,
+    "carbs": 3.049,
+    "fat": 25.183
+  },
+  {
+    "food": "Queijo, parmesão",
+    "kcal": 452.964,
+    "protein": 35.554,
+    "carbs": 1.661,
+    "fat": 33.529
+  },
+  {
+    "food": "Queijo, pasteurizado",
+    "kcal": 303.08,
+    "protein": 9.357,
+    "carbs": 5.676,
+    "fat": 27.435
+  },
+  {
+    "food": "Queijo, petit suisse, morango",
+    "kcal": 121.106,
+    "protein": 5.787,
+    "carbs": 18.462,
+    "fat": 2.838
+  },
+  {
+    "food": "Queijo, prato",
+    "kcal": 359.88,
+    "protein": 22.662,
+    "carbs": 1.879,
+    "fat": 29.106
+  },
+  {
+    "food": "Maria mole",
+    "kcal": 256.578,
+    "protein": 9.63,
+    "carbs": 2.432,
+    "fat": 23.441
+  },
+  {
+    "food": "Queijo, ricota",
+    "kcal": 139.732,
+    "protein": 12.601,
+    "carbs": 3.786,
+    "fat": 8.109
+  },
+  {
+    "food": "Bebida isotônica, sabores variados",
+    "kcal": 25.613,
+    "protein": 0,
+    "carbs": 6.403,
+    "fat": 0
+  },
+  {
+    "food": "Café, infusão 10%",
+    "kcal": 9.071,
+    "protein": 0.713,
+    "carbs": 1.479,
+    "fat": 0.069
+  },
+  {
+    "food": "Cana, caldo de",
+    "kcal": 65.344,
+    "protein": 0,
+    "carbs": 18.151,
+    "fat": 0
+  },
+  {
+    "food": "Cerveja, pilsen 2",
+    "kcal": 40.72,
+    "protein": 0.563,
+    "carbs": 3.317,
+    "fat": 0
+  },
+  {
+    "food": "Chá, erva-doce, infusão 5%",
+    "kcal": 1.397,
+    "protein": 0,
+    "carbs": 0.391,
+    "fat": 0
+  },
+  {
+    "food": "Chá, mate, infusão 5%",
+    "kcal": 2.731,
+    "protein": 0,
+    "carbs": 0.643,
+    "fat": 0.052
+  },
+  {
+    "food": "Chá, preto, infusão 5%",
+    "kcal": 2.248,
+    "protein": 0,
+    "carbs": 0.63,
+    "fat": 0
+  },
+  {
+    "food": "Coco, água de",
+    "kcal": 21.509,
+    "protein": 0,
+    "carbs": 5.285,
+    "fat": 0
+  },
+  {
+    "food": "Refrigerante, tipo água tônica",
+    "kcal": 30.779,
+    "protein": 0,
+    "carbs": 7.953,
+    "fat": 0
+  },
+  {
+    "food": "Refrigerante, tipo cola",
+    "kcal": 33.514,
+    "protein": 0,
+    "carbs": 8.66,
+    "fat": 0
+  },
+  {
+    "food": "Refrigerante, tipo guaraná",
+    "kcal": 38.7,
+    "protein": 0,
+    "carbs": 10,
+    "fat": 0
+  },
+  {
+    "food": "Refrigerante, tipo laranja",
+    "kcal": 45.627,
+    "protein": 0,
+    "carbs": 11.79,
+    "fat": 0
+  },
+  {
+    "food": "Refrigerante, tipo limão",
+    "kcal": 39.719,
+    "protein": 0,
+    "carbs": 10.263,
+    "fat": 0
+  },
+  {
+    "food": "Omelete, de queijo",
+    "kcal": 268.007,
+    "protein": 15.571,
+    "carbs": 0.437,
+    "fat": 22.008
+  },
+  {
+    "food": "Ovo, de codorna, inteiro, cru",
+    "kcal": 176.894,
+    "protein": 13.688,
+    "carbs": 0.772,
+    "fat": 12.68
+  },
+  {
+    "food": "Ovo, de galinha, clara, cozida/10minutos",
+    "kcal": 59.436,
+    "protein": 13.448,
+    "carbs": 0,
+    "fat": 0.089
+  },
+  {
+    "food": "Ovo, de galinha, gema, cozida/10minutos",
+    "kcal": 352.673,
+    "protein": 15.9,
+    "carbs": 1.56,
+    "fat": 30.777
+  },
+  {
+    "food": "Ovo, de galinha, inteiro, cozido/10minutos",
+    "kcal": 145.7,
+    "protein": 13.294,
+    "carbs": 0.615,
+    "fat": 9.476
+  },
+  {
+    "food": "Ovo, de galinha, inteiro, cru",
+    "kcal": 143.112,
+    "protein": 13.03,
+    "carbs": 1.637,
+    "fat": 8.9
+  },
+  {
+    "food": "Ovo, de galinha, inteiro, frito",
+    "kcal": 240.187,
+    "protein": 15.617,
+    "carbs": 1.194,
+    "fat": 18.593
+  },
+  {
+    "food": "Achocolatado, pó",
+    "kcal": 401.02,
+    "protein": 4.203,
+    "carbs": 91.177,
+    "fat": 2.167
+  },
+  {
+    "food": "Açúcar, cristal",
+    "kcal": 386.846,
+    "protein": 0.32,
+    "carbs": 99.61,
+    "fat": 0
+  },
+  {
+    "food": "Açúcar, mascavo",
+    "kcal": 368.555,
+    "protein": 0.758,
+    "carbs": 94.45,
+    "fat": 0.092
+  },
+  {
+    "food": "Açúcar, refinado",
+    "kcal": 386.575,
+    "protein": 0.32,
+    "carbs": 99.54,
+    "fat": 0
+  },
+  {
+    "food": "Chocolate, ao leite",
+    "kcal": 539.587,
+    "protein": 7.22,
+    "carbs": 59.577,
+    "fat": 30.267
+  },
+  {
+    "food": "Chocolate, ao leite, com castanha do Pará",
+    "kcal": 558.876,
+    "protein": 7.412,
+    "carbs": 55.377,
+    "fat": 34.191
+  },
+  {
+    "food": "Chocolate, ao leite, dietético",
+    "kcal": 556.824,
+    "protein": 6.898,
+    "carbs": 56.323,
+    "fat": 33.771
+  },
+  {
+    "food": "Chocolate, meio amargo",
+    "kcal": 474.918,
+    "protein": 4.862,
+    "carbs": 62.423,
+    "fat": 29.857
+  },
+  {
+    "food": "Cocada branca",
+    "kcal": 448.845,
+    "protein": 1.122,
+    "carbs": 81.383,
+    "fat": 13.587
+  },
+  {
+    "food": "Doce, de abóbora, cremoso",
+    "kcal": 198.936,
+    "protein": 0.917,
+    "carbs": 54.613,
+    "fat": 0.207
+  },
+  {
+    "food": "Doce, de leite, cremoso",
+    "kcal": 306.31,
+    "protein": 5.478,
+    "carbs": 59.493,
+    "fat": 5.993
+  },
+  {
+    "food": "Geléia, mocotó, natural",
+    "kcal": 106.087,
+    "protein": 2.125,
+    "carbs": 24.232,
+    "fat": 0.073
+  },
+  {
+    "food": "Glicose de milho",
+    "kcal": 292.118,
+    "protein": 0,
+    "carbs": 79.38,
+    "fat": 0
+  },
+  {
+    "food": "Maria mole",
+    "kcal": 301.236,
+    "protein": 3.813,
+    "carbs": 73.553,
+    "fat": 0.19
+  },
+  {
+    "food": "Maria mole, coco queimado",
+    "kcal": 306.632,
+    "protein": 3.935,
+    "carbs": 75.059,
+    "fat": 0.089
+  },
+  {
+    "food": "Marmelada",
+    "kcal": 257.241,
+    "protein": 0.4,
+    "carbs": 70.763,
+    "fat": 0.137
+  },
+  {
+    "food": "Mel, de abelha",
+    "kcal": 309.243,
+    "protein": 0,
+    "carbs": 84.033,
+    "fat": 0
+  },
+  {
+    "food": "Melado",
+    "kcal": 296.506,
+    "protein": 0,
+    "carbs": 76.617,
+    "fat": 0
+  },
+  {
+    "food": "Quindim",
+    "kcal": 411.349,
+    "protein": 4.737,
+    "carbs": 46.299,
+    "fat": 24.425
+  },
+  {
+    "food": "Rapadura",
+    "kcal": 351.958,
+    "protein": 0.99,
+    "carbs": 90.792,
+    "fat": 0.071
+  },
+  {
+    "food": "Café, pó, torrado",
+    "kcal": 418.619,
+    "protein": 14.7,
+    "carbs": 65.753,
+    "fat": 11.947
+  },
+  {
+    "food": "Capuccino, pó",
+    "kcal": 417.407,
+    "protein": 11.313,
+    "carbs": 73.614,
+    "fat": 8.633
+  },
+  {
+    "food": "Fermento em pó, químico",
+    "kcal": 89.722,
+    "protein": 0.475,
+    "carbs": 43.911,
+    "fat": 0.073
+  },
+  {
+    "food": "Fermento, biológico, levedura, tablete",
+    "kcal": 89.795,
+    "protein": 16.957,
+    "carbs": 7.699,
+    "fat": 1.518
+  },
+  {
+    "food": "Gelatina, sabores variados, pó",
+    "kcal": 380.223,
+    "protein": 8.887,
+    "carbs": 89.223,
+    "fat": 0
+  },
+  {
+    "food": "Shoyu",
+    "kcal": 60.928,
+    "protein": 3.313,
+    "carbs": 11.648,
+    "fat": 0.327
+  },
+  {
+    "food": "Tempero a base de sal",
+    "kcal": 21.33,
+    "protein": 2.667,
+    "carbs": 2.073,
+    "fat": 0.263
+  },
+  {
+    "food": "Azeitona, preta, conserva",
+    "kcal": 194.154,
+    "protein": 1.163,
+    "carbs": 5.545,
+    "fat": 20.345
+  },
+  {
+    "food": "Azeitona, verde, conserva",
+    "kcal": 136.936,
+    "protein": 0.948,
+    "carbs": 4.102,
+    "fat": 14.216
+  },
+  {
+    "food": "Chantilly, spray, com gordura vegetal",
+    "kcal": 314.956,
+    "protein": 0.525,
+    "carbs": 16.855,
+    "fat": 27.271
+  },
+  {
+    "food": "Leite, de coco",
+    "kcal": 166.16,
+    "protein": 1.014,
+    "carbs": 2.195,
+    "fat": 18.364
+  },
+  {
+    "food": "Maionese, tradicional com ovos",
+    "kcal": 302.153,
+    "protein": 0.581,
+    "carbs": 7.9,
+    "fat": 30.498
+  },
+  {
+    "food": "Acarajé",
+    "kcal": 289.212,
+    "protein": 8.346,
+    "carbs": 19.114,
+    "fat": 19.93
+  },
+  {
+    "food": "Arroz carreteiro",
+    "kcal": 153.772,
+    "protein": 10.829,
+    "carbs": 11.585,
+    "fat": 7.124
+  },
+  {
+    "food": "Baião de dois, arroz e feijão-de-corda",
+    "kcal": 135.681,
+    "protein": 6.24,
+    "carbs": 20.418,
+    "fat": 3.228
+  },
+  {
+    "food": "Barreado",
+    "kcal": 164.975,
+    "protein": 18.269,
+    "carbs": 0.236,
+    "fat": 9.534
+  },
+  {
+    "food": "Bife à cavalo, com contra filé",
+    "kcal": 291.23,
+    "protein": 23.66,
+    "carbs": 0,
+    "fat": 21.147
+  },
+  {
+    "food": "Bolinho de arroz",
+    "kcal": 273.514,
+    "protein": 8.04,
+    "carbs": 41.683,
+    "fat": 8.292
+  },
+  {
+    "food": "Camarão à baiana",
+    "kcal": 100.783,
+    "protein": 7.942,
+    "carbs": 3.174,
+    "fat": 5.968
+  },
+  {
+    "food": "Charuto, de repolho",
+    "kcal": 78.235,
+    "protein": 6.779,
+    "carbs": 10.133,
+    "fat": 1.117
+  },
+  {
+    "food": "Cuscuz, de milho, cozido com sal",
+    "kcal": 113.459,
+    "protein": 2.156,
+    "carbs": 25.281,
+    "fat": 0.68
+  },
+  {
+    "food": "Cuscuz, paulista",
+    "kcal": 142.123,
+    "protein": 2.558,
+    "carbs": 22.514,
+    "fat": 4.648
+  },
+  {
+    "food": "Cuxá, molho",
+    "kcal": 80.092,
+    "protein": 5.644,
+    "carbs": 5.739,
+    "fat": 3.593
+  },
+  {
+    "food": "Dobradinha",
+    "kcal": 124.5,
+    "protein": 19.773,
+    "carbs": 0,
+    "fat": 4.442
+  },
+  {
+    "food": "Estrogonofe de carne",
+    "kcal": 173.141,
+    "protein": 15.031,
+    "carbs": 2.975,
+    "fat": 10.803
+  },
+  {
+    "food": "Estrogonofe de frango",
+    "kcal": 156.806,
+    "protein": 17.552,
+    "carbs": 2.594,
+    "fat": 7.962
+  },
+  {
+    "food": "Feijão tropeiro mineiro",
+    "kcal": 151.562,
+    "protein": 10.171,
+    "carbs": 19.582,
+    "fat": 6.791
+  },
+  {
+    "food": "Feijoada",
+    "kcal": 116.933,
+    "protein": 8.671,
+    "carbs": 11.642,
+    "fat": 6.477
+  },
+  {
+    "food": "Frango, com açafrão",
+    "kcal": 112.784,
+    "protein": 9.698,
+    "carbs": 4.062,
+    "fat": 6.17
+  },
+  {
+    "food": "Macarrão, molho bolognesa",
+    "kcal": 119.532,
+    "protein": 4.934,
+    "carbs": 22.522,
+    "fat": 0.89
+  },
+  {
+    "food": "Maniçoba",
+    "kcal": 134.223,
+    "protein": 9.958,
+    "carbs": 3.419,
+    "fat": 8.699
+  },
+  {
+    "food": "Quibebe",
+    "kcal": 86.349,
+    "protein": 8.556,
+    "carbs": 6.644,
+    "fat": 2.672
+  },
+  {
+    "food": "Salada, de legumes, com maionese",
+    "kcal": 96.104,
+    "protein": 1.05,
+    "carbs": 8.924,
+    "fat": 7.039
+  },
+  {
+    "food": "Salada, de legumes, cozida no vapor",
+    "kcal": 35.408,
+    "protein": 2.006,
+    "carbs": 7.089,
+    "fat": 0.312
+  },
+  {
+    "food": "Salpicão, de frango",
+    "kcal": 147.865,
+    "protein": 13.925,
+    "carbs": 4.569,
+    "fat": 7.841
+  },
+  {
+    "food": "Sarapatel",
+    "kcal": 122.982,
+    "protein": 18.473,
+    "carbs": 1.094,
+    "fat": 4.42
+  },
+  {
+    "food": "Tabule",
+    "kcal": 57.453,
+    "protein": 2.046,
+    "carbs": 10.581,
+    "fat": 1.208
+  },
+  {
+    "food": "Tacacá",
+    "kcal": 46.889,
+    "protein": 6.958,
+    "carbs": 3.39,
+    "fat": 0.36
+  },
+  {
+    "food": "Tapioca, com manteiga",
+    "kcal": 347.827,
+    "protein": 0.09,
+    "carbs": 63.592,
+    "fat": 10.908
+  },
+  {
+    "food": "Tucupi, com pimenta-de-cheiro",
+    "kcal": 27.184,
+    "protein": 2.056,
+    "carbs": 4.738,
+    "fat": 0.284
+  },
+  {
+    "food": "Vaca atolada",
+    "kcal": 144.897,
+    "protein": 5.123,
+    "carbs": 10.061,
+    "fat": 9.322
+  },
+  {
+    "food": "Vatapá",
+    "kcal": 254.893,
+    "protein": 5.998,
+    "carbs": 9.748,
+    "fat": 23.226
+  },
+  {
+    "food": "Virado à paulista",
+    "kcal": 306.947,
+    "protein": 10.181,
+    "carbs": 14.109,
+    "fat": 25.591
+  },
+  {
+    "food": "Yakisoba",
+    "kcal": 112.802,
+    "protein": 7.517,
+    "carbs": 18.251,
+    "fat": 2.607
+  },
+  {
+    "food": "Amendoim, grão, cru",
+    "kcal": 544.053,
+    "protein": 27.191,
+    "carbs": 20.314,
+    "fat": 43.85
+  },
+  {
+    "food": "Amendoim, torrado, salgado",
+    "kcal": 605.781,
+    "protein": 22.475,
+    "carbs": 18.702,
+    "fat": 53.963
+  },
+  {
+    "food": "Ervilha, em vagem",
+    "kcal": 88.094,
+    "protein": 7.452,
+    "carbs": 14.228,
+    "fat": 0.471
+  },
+  {
+    "food": "Ervilha, enlatada, drenada",
+    "kcal": 73.845,
+    "protein": 4.598,
+    "carbs": 13.442,
+    "fat": 0.38
+  },
+  {
+    "food": "Feijão, carioca, cozido",
+    "kcal": 76.424,
+    "protein": 4.775,
+    "carbs": 13.591,
+    "fat": 0.542
+  },
+  {
+    "food": "Feijão, carioca, cru",
+    "kcal": 329.027,
+    "protein": 19.982,
+    "carbs": 61.221,
+    "fat": 1.257
+  },
+  {
+    "food": "Feijão, fradinho, cozido",
+    "kcal": 78.009,
+    "protein": 5.094,
+    "carbs": 13.5,
+    "fat": 0.644
+  },
+  {
+    "food": "Feijão, fradinho, cru",
+    "kcal": 339.165,
+    "protein": 20.208,
+    "carbs": 61.24,
+    "fat": 2.365
+  },
+  {
+    "food": "Feijão, jalo, cozido",
+    "kcal": 92.74,
+    "protein": 6.144,
+    "carbs": 16.495,
+    "fat": 0.512
+  },
+  {
+    "food": "Feijão, jalo, cru",
+    "kcal": 327.905,
+    "protein": 20.104,
+    "carbs": 61.479,
+    "fat": 0.947
+  },
+  {
+    "food": "Feijão, preto, cozido",
+    "kcal": 77.027,
+    "protein": 4.479,
+    "carbs": 14.005,
+    "fat": 0.536
+  },
+  {
+    "food": "Feijão, preto, cru",
+    "kcal": 323.566,
+    "protein": 21.344,
+    "carbs": 58.752,
+    "fat": 1.24
+  },
+  {
+    "food": "Feijão, rajado, cozido",
+    "kcal": 84.702,
+    "protein": 5.537,
+    "carbs": 15.268,
+    "fat": 0.4
+  },
+  {
+    "food": "Feijão, rajado, cru",
+    "kcal": 325.844,
+    "protein": 17.271,
+    "carbs": 62.929,
+    "fat": 1.17
+  },
+  {
+    "food": "Feijão, rosinha, cozido",
+    "kcal": 67.866,
+    "protein": 4.54,
+    "carbs": 11.823,
+    "fat": 0.477
+  },
+  {
+    "food": "Feijão, rosinha, cru",
+    "kcal": 336.962,
+    "protein": 20.917,
+    "carbs": 62.223,
+    "fat": 1.33
+  },
+  {
+    "food": "Feijão, roxo, cozido",
+    "kcal": 76.893,
+    "protein": 5.721,
+    "carbs": 12.908,
+    "fat": 0.538
+  },
+  {
+    "food": "Feijão, roxo, cru",
+    "kcal": 331.415,
+    "protein": 22.167,
+    "carbs": 59.987,
+    "fat": 1.237
+  },
+  {
+    "food": "Grão-de-bico, cru",
+    "kcal": 354.703,
+    "protein": 21.229,
+    "carbs": 57.884,
+    "fat": 5.43
+  },
+  {
+    "food": "Guandu, cru",
+    "kcal": 344.134,
+    "protein": 18.965,
+    "carbs": 64,
+    "fat": 2.132
+  },
+  {
+    "food": "Lentilha, cozida",
+    "kcal": 92.639,
+    "protein": 6.31,
+    "carbs": 16.302,
+    "fat": 0.525
+  },
+  {
+    "food": "Lentilha, crua",
+    "kcal": 339.141,
+    "protein": 23.152,
+    "carbs": 62.004,
+    "fat": 0.77
+  },
+  {
+    "food": "Paçoca, amendoim",
+    "kcal": 486.927,
+    "protein": 15.996,
+    "carbs": 52.376,
+    "fat": 26.075
+  },
+  {
+    "food": "Pé-de-moleque, amendoim",
+    "kcal": 503.19,
+    "protein": 13.162,
+    "carbs": 54.73,
+    "fat": 28.048
+  },
+  {
+    "food": "Soja, farinha",
+    "kcal": 403.956,
+    "protein": 36.03,
+    "carbs": 38.44,
+    "fat": 14.633
+  },
+  {
+    "food": "Soja, extrato solúvel, natural, fluido",
+    "kcal": 39.105,
+    "protein": 2.381,
+    "carbs": 4.275,
+    "fat": 1.606
+  },
+  {
+    "food": "Soja, extrato solúvel, pó",
+    "kcal": 458.896,
+    "protein": 35.688,
+    "carbs": 28.483,
+    "fat": 26.181
+  },
+  {
+    "food": "Soja, queijo (tofu)",
+    "kcal": 64.485,
+    "protein": 6.553,
+    "carbs": 2.127,
+    "fat": 3.953
+  },
+  {
+    "food": "Tremoço, cru",
+    "kcal": 381.278,
+    "protein": 33.575,
+    "carbs": 43.786,
+    "fat": 10.342
+  },
+  {
+    "food": "Tremoço, em conserva",
+    "kcal": 120.643,
+    "protein": 11.108,
+    "carbs": 12.389,
+    "fat": 3.784
+  },
+  {
+    "food": "Amêndoa, torrada, salgada",
+    "kcal": 580.747,
+    "protein": 18.555,
+    "carbs": 29.547,
+    "fat": 47.324
+  },
+  {
+    "food": "Castanha-de-caju, torrada, salgada",
+    "kcal": 570.168,
+    "protein": 18.509,
+    "carbs": 29.135,
+    "fat": 46.28
+  },
+  {
+    "food": "Castanha-do-Brasil, crua",
+    "kcal": 642.963,
+    "protein": 14.536,
+    "carbs": 15.079,
+    "fat": 63.459
+  },
+  {
+    "food": "Coco, cru",
+    "kcal": 406.487,
+    "protein": 3.692,
+    "carbs": 10.402,
+    "fat": 41.976
+  },
+  {
+    "food": "Farinha, de mesocarpo de babaçu, crua",
+    "kcal": 328.771,
+    "protein": 1.406,
+    "carbs": 79.173,
+    "fat": 0.198
+  },
+  {
+    "food": "Gergelim, semente",
+    "kcal": 583.547,
+    "protein": 21.165,
+    "carbs": 21.618,
+    "fat": 50.433
+  },
+  {
+    "food": "Linhaça, semente",
+    "kcal": 495.096,
+    "protein": 14.084,
+    "carbs": 43.312,
+    "fat": 32.253
+  },
+  {
+    "food": "Pinhão, cozido",
+    "kcal": 174.37,
+    "protein": 2.98,
+    "carbs": 43.918,
+    "fat": 0.747
+  },
+  {
+    "food": "Pupunha, cozida",
+    "kcal": 218.534,
+    "protein": 2.523,
+    "carbs": 29.569,
+    "fat": 12.762
+  },
+  {
+    "food": "Noz, crua",
+    "kcal": 620.06,
+    "protein": 13.971,
+    "carbs": 18.364,
+    "fat": 59.36
+  }
+]

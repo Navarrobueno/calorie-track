@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CalorieTrack · Diário alimentar</title>
+<link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script>
+</head>
+<body>
+<header><div class="wrap row"><strong class="brand"><i></i>CalorieTrack</strong>
+<nav hidden><button id="diary">Diário</button><button id="dashboard">Painel</button><button id="history">Histórico</button><button id="logout">Sair</button></nav></div></header>
+<main class="wrap">
+<section id="auth" hidden>
+<div class="cover"><small>DIÁRIO ALIMENTAR</small><h1>Sua alimentação,<br>dia a dia.</h1><p>Registre refeições e acompanhe suas calorias e macronutrientes em um só lugar.</p>
+</div>
+<form id="access" method="post"><h2>Boas-vindas!</h2><p role="status">Entre para acessar seu diário.</p>
+<label hidden>Nome<input name="name" maxlength="60" autocomplete="name"></label>
+<label>E-mail<input type="email" name="email" required autocomplete="email" placeholder="voce@exemplo.com"></label>
+<label><span id="passwordTitle">Senha</span><input type="password" name="password" required minlength="8" autocomplete="current-password" placeholder="Mínimo de 8 caracteres"></label>
+<label hidden>Confirme a nova senha<input name="confirmation" type="password" autocomplete="new-password" disabled></label>
+<button type="button" id="forgot">Esqueci minha senha</button>
+<button class="primary">Entrar</button><button type="button" id="toggle">Criar uma conta</button></form></section>
+<section id="home" hidden>
+<div class="row"><div><small id="hello"></small><h1>Meu diário</h1></div><div class="dates"><button id="prev" aria-label="Dia anterior">‹</button><input type="date" aria-label="Data do diário" id="date"><button id="next" aria-label="Próximo dia">›</button></div></div>
+<div id="stats"></div>
+<div id="dailyWeight"></div>
+<div class="row"><h2>Refeições</h2><button class="primary" id="add">＋ Adicionar alimento</button></div>
+<div id="meals"></div></section>
+<section id="panel" hidden>
+<div class="row"><h1>Meu progresso</h1>
+<div id="periods"><button data-period="day">Dia</button><button data-period="month">Mês</button><button data-period="year">Ano</button></div></div>
+<div class="row"><h2 id="periodTitle"></h2>
+<div class="dates"><button id="backPeriod" aria-label="Período anterior">‹</button><input type="date" id="anchor" aria-label="Data de referência"><button id="forwardPeriod" aria-label="Próximo período">›</button></div></div>
+<div id="summary" aria-label="Totais do período"></div>
+<article><div class="row"><h2 id="chartTitle"></h2><select id="metric" aria-label="Indicador do gráfico"></select></div>
+<p id="hint"></p><div id="plot"></div></article>
+<article id="weightSummary"></article>
+<div id="panelWeight"></div>
+<article><h2>Detalhes do período</h2><div class="scroll"><table><thead></thead><tbody></tbody></table></div></article>
+</section>
+<section id="past" hidden><h1>Histórico</h1><div id="records"></div></section>
+</main>
+<form id="weigh" class="row" hidden>
+<div><strong id="weightLabel"></strong><div role="status" id="weightStatus"></div></div>
+<div class="row"><input aria-label="Peso em kg" name="kg" type="number" min="0.1" max="1000" step="0.01" required placeholder="Peso (kg)">
+<button class="primary">Salvar peso</button><button type="button" id="removeWeight">Excluir</button></div>
+</form>
+<dialog><div class="row"><h2>Adicionar alimento</h2><button id="close" aria-label="Fechar">✕</button></div>
+<form id="search"><input name="q" required minlength="2" maxlength="100" aria-label="Pesquisar alimento" placeholder="Ex. iogurte natural"><button class="primary">Buscar</button></form>
+<p>Busca local na TACO (NEPA/Unicamp). Para marcas, use o <a href="https://br.openfoodfacts.org/">Open Food Facts</a> (ODbL).</p>
+<button type="button" id="brands">Buscar produtos de marca</button>
+<div id="results" aria-live="polite"></div>
+<form id="entry">
+<label>Refeição<select name="meal"></select></label>
+<label>Alimento<input name="food" required maxlength="200" placeholder="Selecione acima ou digite o nome"></label>
+<h3>Valores por 100 g</h3><div id="fields"></div>
+<label>Porção consumida (g)<input type="number" name="grams" required min="0.1" max="10000" step="any" value="100"></label>
+<button class="primary">Salvar no diário</button></form></dialog>
+<div id="notice" hidden role="alert"></div>
+</body></html>
